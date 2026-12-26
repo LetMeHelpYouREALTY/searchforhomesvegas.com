@@ -9,7 +9,7 @@ import { withPageCanonical } from "@/lib/metadata";
 export const metadata: Metadata = withPageCanonical("/neighborhoods/centennial-hills", {
   title: "Centennial Hills | Las Vegas Homes",
   description:
-    "Find Centennial Hills homes with Nevada Properties. Dr. Jan Duffy specializes in this established northwest community. Median price $495K. Call (702) 500-1955.",
+    "Find Centennial Hills homes with Nevada Properties. Dr. Jan Duffy specializes in this northwest Las Vegas community. Call (702) 500-1955.",
   keywords: [
     "Centennial Hills",
     "Centennial Hills homes for sale",
@@ -28,7 +28,7 @@ const faqSchema = {
       name: "What is the current median home price in Centennial Hills?",
       acceptedAnswer: {
         "@type": "Answer",
-        text: "As of January 2026, Centennial Hills' median home price is $495,000, up 4.8% year-over-year. Prices range from $380,000 for smaller homes to over $900,000 for larger properties with mountain views.",
+        text: "In November 2026, the median sale price in ZIP 89149, which covers much of Centennial Hills, was $564,888, up 29.1% from a year earlier, with 37 homes sold (Source: Rechat market data, November 2026, all residential). Small areas can swing a lot from month to month.",
       },
     },
     {
@@ -96,26 +96,27 @@ export default function CentennialHillsPage() {
           {/* Market Stats */}
           <section className="mb-16 bg-slate-900 text-white rounded-2xl p-8 md:p-12 max-w-5xl mx-auto">
             <h2 className="text-2xl font-bold mb-8 text-center">
-              Centennial Hills Market | January 2026
+              Centennial Hills Area (ZIP 89149) | November 2026
             </h2>
             <div className="grid grid-cols-2 md:grid-cols-4 gap-6">
               <div className="text-center">
-                <div className="text-3xl font-bold text-blue-400 mb-1">$495,000</div>
-                <div className="text-slate-300 text-sm">Median Home Price</div>
+                <div className="text-3xl font-bold text-blue-400 mb-1">$564,888</div>
+                <div className="text-slate-300 text-sm">Median Sale Price</div>
               </div>
               <div className="text-center">
-                <div className="text-3xl font-bold text-green-400 mb-1">25 Days</div>
-                <div className="text-slate-300 text-sm">Avg. Days on Market</div>
+                <div className="text-3xl font-bold text-blue-400 mb-1">40</div>
+                <div className="text-slate-300 text-sm">Days on Market</div>
               </div>
               <div className="text-center">
-                <div className="text-3xl font-bold mb-1">203</div>
-                <div className="text-slate-300 text-sm">Active Listings</div>
+                <div className="text-3xl font-bold text-blue-400 mb-1">282</div>
+                <div className="text-slate-300 text-sm">Homes Listed for Sale</div>
               </div>
               <div className="text-center">
-                <div className="text-3xl font-bold text-green-400 mb-1">+4.8%</div>
-                <div className="text-slate-300 text-sm">YoY Appreciation</div>
+                <div className="text-3xl font-bold text-blue-400 mb-1">37</div>
+                <div className="text-slate-300 text-sm">Homes Sold in November</div>
               </div>
             </div>
+            <p className="text-center text-slate-400 text-xs mt-6">ZIP 89149 covers much of Centennial Hills. All residential · Source: Rechat market data, November 2026 · Small areas swing month to month</p>
           </section>
 
           {/* Main Content */}
@@ -286,11 +287,7 @@ export default function CentennialHillsPage() {
               </div>
 
               <p className="mt-8">
-                The current market shows <strong>203 active listings</strong> with homes averaging
-                <strong> 25 days on market</strong>. The median price of <strong>$495,000</strong>
-                represents solid 4.8% year-over-year appreciation while remaining more accessible
-                than Summerlin's higher-priced neighborhoods. Properties range from $380,000 for
-                smaller homes to over $900,000 for larger properties with premium lots and views.
+                In November 2026, ZIP 89149, which covers much of Centennial Hills, had 282 homes listed for sale, and homes that sold spent about 40 days on market. The median sale price was $564,888 (Source: Rechat market data, November 2026, all residential). Homes range from smaller houses to larger properties with premium lots and views.
               </p>
               <p>
                 Working with <strong>Berkshire Hathaway HomeServices</strong> in Centennial Hills means
@@ -330,9 +327,7 @@ export default function CentennialHillsPage() {
                   What is the current median home price in Centennial Hills?
                 </h3>
                 <p className="text-slate-600">
-                  As of January 2026, Centennial Hills' median home price is $495,000, up 4.8%
-                  year-over-year. Prices range from $380,000 for smaller homes to over $900,000
-                  for larger properties with mountain views.
+                  In November 2026, the median sale price in ZIP 89149, which covers much of Centennial Hills, was $564,888, up 29.1% from a year earlier, with 37 homes sold (Source: Rechat market data, November 2026, all residential). Small areas can swing a lot from month to month.
                 </p>
               </div>
               <div className="bg-white border border-slate-200 rounded-lg p-6">
@@ -389,7 +384,7 @@ export default function CentennialHillsPage() {
             </p>
           </section>
         </div>
-        <div className="text-center text-sm text-slate-500 mt-8">Last Updated: January 2026</div>
+        <div className="text-center text-sm text-slate-500 mt-8">Last Updated: December 26, 2026</div>
       </main>
       <RealScoutListings />
       <Footer />

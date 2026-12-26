@@ -23,45 +23,39 @@ export const metadata: Metadata = withPageCanonical("/investment-properties", {
 const investmentAreas = [
   {
     area: "North Las Vegas",
-    avgPrice: "$385K",
-    avgRent: "$1,950",
-    capRate: "5.2%",
-    appreciation: "+3.2%",
+    median: "$408,000",
+    sold: "133",
+    dom: "35",
   },
   {
     area: "Henderson",
-    avgPrice: "$485K",
-    avgRent: "$2,300",
-    capRate: "4.5%",
-    appreciation: "+5.1%",
+    median: "$472,375",
+    sold: "238",
+    dom: "37",
   },
   {
-    area: "Spring Valley",
-    avgPrice: "$420K",
-    avgRent: "$2,100",
-    capRate: "4.8%",
-    appreciation: "+4.0%",
+    area: "City of Las Vegas",
+    median: "$427,500",
+    sold: "404",
+    dom: "35",
   },
   {
-    area: "Summerlin",
-    avgPrice: "$625K",
-    avgRent: "$2,800",
-    capRate: "4.0%",
-    appreciation: "+6.8%",
+    area: "Summerlin (ZIP 89138)",
+    median: "$730,000",
+    sold: "43",
+    dom: "42",
   },
   {
-    area: "Enterprise",
-    avgPrice: "$450K",
-    avgRent: "$2,200",
-    capRate: "4.6%",
-    appreciation: "+4.5%",
+    area: "Mountains Edge area (ZIP 89178)",
+    median: "$469,750",
+    sold: "23",
+    dom: "37",
   },
   {
-    area: "Centennial Hills",
-    avgPrice: "$495K",
-    avgRent: "$2,400",
-    capRate: "4.4%",
-    appreciation: "+4.8%",
+    area: "Centennial Hills area (ZIP 89149)",
+    median: "$564,888",
+    sold: "37",
+    dom: "40",
   },
 ];
 
@@ -80,7 +74,7 @@ export default function InvestmentPropertiesPage() {
               Las Vegas Investment Properties
             </h1>
             <p className="text-xl text-slate-600">
-              No state income tax, strong appreciation, and excellent rental yields. Discover why
+              No state income tax and steady rental demand. Discover why
               investors choose Las Vegas—with guidance from{" "}
               <strong>Berkshire Hathaway HomeServices</strong>.
             </p>
@@ -107,8 +101,8 @@ export default function InvestmentPropertiesPage() {
               </div>
               <div className="text-center">
                 <BarChart className="h-12 w-12 text-yellow-400 mx-auto mb-3" />
-                <h3 className="font-bold mb-1">Strong Cap Rates</h3>
-                <p className="text-slate-400 text-sm">4-6% typical returns</p>
+                <h3 className="font-bold mb-1">Rental Analysis</h3>
+                <p className="text-slate-400 text-sm">Ask for current rents and returns</p>
               </div>
             </div>
           </section>
@@ -116,27 +110,16 @@ export default function InvestmentPropertiesPage() {
           {/* Market Stats */}
           <section className="mb-16 max-w-6xl mx-auto">
             <h2 className="text-3xl font-bold text-slate-900 mb-8 text-center">
-              Investment Property Markets | January 2026
+              Investment Areas: Home Sales | November 2026
             </h2>
             <div className="overflow-x-auto">
               <table className="w-full bg-white border border-slate-200 rounded-lg">
                 <thead className="bg-slate-50">
                   <tr>
-                    <th className="px-6 py-3 text-left text-sm font-semibold text-slate-900">
-                      Area
-                    </th>
-                    <th className="px-6 py-3 text-left text-sm font-semibold text-slate-900">
-                      Avg Price
-                    </th>
-                    <th className="px-6 py-3 text-left text-sm font-semibold text-slate-900">
-                      Avg Rent
-                    </th>
-                    <th className="px-6 py-3 text-left text-sm font-semibold text-slate-900">
-                      Cap Rate
-                    </th>
-                    <th className="px-6 py-3 text-left text-sm font-semibold text-slate-900">
-                      Appreciation
-                    </th>
+                    <th className="px-6 py-3 text-left text-sm font-semibold text-slate-900">Area</th>
+                    <th className="px-6 py-3 text-left text-sm font-semibold text-slate-900">Median Sale Price</th>
+                    <th className="px-6 py-3 text-left text-sm font-semibold text-slate-900">Homes Sold</th>
+                    <th className="px-6 py-3 text-left text-sm font-semibold text-slate-900">Days on Market</th>
                   </tr>
                 </thead>
                 <tbody>
@@ -146,17 +129,16 @@ export default function InvestmentPropertiesPage() {
                       className={index % 2 === 0 ? "bg-white" : "bg-slate-50"}
                     >
                       <td className="px-6 py-4 font-medium text-slate-900">{area.area}</td>
-                      <td className="px-6 py-4 text-slate-700">{area.avgPrice}</td>
-                      <td className="px-6 py-4 text-slate-700">{area.avgRent}/mo</td>
-                      <td className="px-6 py-4 text-green-600 font-medium">{area.capRate}</td>
-                      <td className="px-6 py-4 text-blue-600 font-medium">{area.appreciation}</td>
+                      <td className="px-6 py-4 text-slate-700">{area.median}</td>
+                      <td className="px-6 py-4 text-slate-700">{area.sold}</td>
+                      <td className="px-6 py-4 text-slate-700">{area.dom} days</td>
                     </tr>
                   ))}
                 </tbody>
               </table>
             </div>
             <p className="text-center text-slate-500 text-sm mt-4">
-              Data represents single-family rental properties. Actual returns vary by property.
+              November 2026, all residential · Source: Rechat market data, November 2026. ZIP-code rows cover wider areas than the named community. Rents, cap rates and returns vary by property; ask Dr. Jan for current figures on a specific home.
             </p>
           </section>
 
@@ -248,8 +230,7 @@ export default function InvestmentPropertiesPage() {
                 <Calculator className="h-8 w-8 text-blue-600 mb-4" />
                 <h3 className="font-bold text-lg text-slate-900 mb-2">Cap Rate (Capitalization Rate)</h3>
                 <p className="text-slate-600 text-sm mb-4">
-                  Net Operating Income ÷ Property Value. Las Vegas cap rates range from 4-6%,
-                  competitive with major metros. Higher cap rates typically mean higher risk neighborhoods.
+                  Net Operating Income ÷ Property Value. Cap rates vary by neighborhood and property. Higher cap rates typically mean higher risk neighborhoods.
                 </p>
                 <div className="bg-slate-50 rounded p-3 text-sm">
                   <strong>Example:</strong> $485K Henderson home renting at $2,300/mo = ~4.5% cap rate
@@ -259,8 +240,7 @@ export default function InvestmentPropertiesPage() {
                 <TrendingUp className="h-8 w-8 text-green-600 mb-4" />
                 <h3 className="font-bold text-lg text-slate-900 mb-2">Cash-on-Cash Return</h3>
                 <p className="text-slate-600 text-sm mb-4">
-                  Annual cash flow ÷ Cash invested. With 25% down payment and financing, Las Vegas
-                  properties often achieve 8-12% cash-on-cash returns through leverage.
+                  Annual cash flow ÷ Cash invested. Financing changes this number, so compare it property by property.
                 </p>
                 <div className="bg-slate-50 rounded p-3 text-sm">
                   <strong>Example:</strong> $121K down on $485K property with $400/mo net = 4% cash-on-cash
@@ -270,8 +250,7 @@ export default function InvestmentPropertiesPage() {
                 <BarChart className="h-8 w-8 text-purple-600 mb-4" />
                 <h3 className="font-bold text-lg text-slate-900 mb-2">Total Return</h3>
                 <p className="text-slate-600 text-sm mb-4">
-                  Cash flow + appreciation + loan paydown + tax benefits. Las Vegas's strong appreciation
-                  (4-6% annually) combined with rental income creates total returns of 12-18%.
+                  Cash flow + appreciation + loan paydown + tax benefits. Appreciation and rental income together make up your total return, and both vary by property and year.
                 </p>
                 <div className="bg-slate-50 rounded p-3 text-sm">
                   <strong>Note:</strong> Tax benefits include depreciation, mortgage interest, and expense deductions
@@ -281,8 +260,7 @@ export default function InvestmentPropertiesPage() {
                 <DollarSign className="h-8 w-8 text-amber-600 mb-4" />
                 <h3 className="font-bold text-lg text-slate-900 mb-2">Price-to-Rent Ratio</h3>
                 <p className="text-slate-600 text-sm mb-4">
-                  Property price ÷ Annual rent. Las Vegas ratios of 15-18 indicate healthy investment
-                  potential. Ratios above 20 suggest overpriced markets.
+                  Property price ÷ Annual rent. Lower ratios mean rents are high compared with prices; higher ratios mean prices are high compared with rents.
                 </p>
                 <div className="bg-slate-50 rounded p-3 text-sm">
                   <strong>Example:</strong> $385K ÷ $23,400/year = 16.5 ratio (favorable)
@@ -300,8 +278,7 @@ export default function InvestmentPropertiesPage() {
               <div className="bg-white rounded-xl p-6">
                 <h3 className="font-bold text-xl text-slate-900 mb-2">North Las Vegas</h3>
                 <p className="text-slate-600 mb-4">
-                  <strong>Best for: Cash flow investors.</strong> Highest cap rates in the valley (5.2%+)
-                  with lower entry prices. Growing population as Amazon, Fanatics, and other employers
+                  <strong>Best for: Cash flow investors.</strong> Lower entry prices than Henderson or Summerlin (November 2026 median sale price $408,000, Rechat market data). Growing population as Amazon, Fanatics, and other employers
                   expand. School quality varies by area—research specific zones.
                 </p>
                 <div className="grid grid-cols-3 gap-4 text-sm">
@@ -326,9 +303,7 @@ export default function InvestmentPropertiesPage() {
               <div className="bg-white rounded-xl p-6">
                 <h3 className="font-bold text-xl text-slate-900 mb-2">Summerlin</h3>
                 <p className="text-slate-600 mb-4">
-                  <strong>Best for: Appreciation investors.</strong> Premium neighborhood with strongest
-                  appreciation (6.8% YoY). Lower cap rates but exceptional tenant quality and
-                  very low vacancy. Best-in-class schools and amenities.
+                  <strong>Best for: Appreciation investors.</strong> Higher-priced area (ZIP 89138 November 2026 median sale price $730,000, Rechat market data). Parks, trails and Downtown Summerlin nearby.
                 </p>
                 <div className="grid grid-cols-3 gap-4 text-sm">
                   <div><span className="font-medium">Entry:</span> $550K-$800K</div>
@@ -378,7 +353,7 @@ export default function InvestmentPropertiesPage() {
                     </li>
                     <li className="flex items-start">
                       <CheckCircle className="h-5 w-5 text-blue-500 mr-2 mt-0.5 flex-shrink-0" />
-                      <div>Strong appreciation outpaces many markets</div>
+                      <div>Ask for current price trends by area</div>
                     </li>
                     <li className="flex items-start">
                       <CheckCircle className="h-5 w-5 text-blue-500 mr-2 mt-0.5 flex-shrink-0" />
@@ -404,7 +379,7 @@ export default function InvestmentPropertiesPage() {
               {[
                 {
                   q: "What returns can I expect from Las Vegas rental property?",
-                  a: "Typical cap rates range from 4-6%, with appreciation adding another 4-5% annually in recent years. Total returns of 8-10% are achievable in the right neighborhoods. Dr. Jan provides detailed ROI analysis on any property you're considering.",
+                  a: "Returns depend on the price, rent, financing and costs of each property, so there is no single typical figure. Dr. Jan provides detailed ROI analysis on any property you're considering.",
                 },
                 {
                   q: "Do you help out-of-state investors?",
@@ -416,7 +391,7 @@ export default function InvestmentPropertiesPage() {
                 },
                 {
                   q: "What's the best area for investment properties?",
-                  a: "It depends on your strategy. North Las Vegas offers the best cap rates, while Summerlin provides stronger appreciation. Henderson balances both. Dr. Jan analyzes your goals to recommend the right areas.",
+                  a: "It depends on your strategy. North Las Vegas has lower entry prices, Summerlin has higher prices, and Henderson falls in between. Dr. Jan analyzes your goals to recommend the right areas.",
                 },
               ].map((faq, index) => (
                 <div key={index} className="bg-slate-50 rounded-lg p-6">
@@ -450,7 +425,7 @@ export default function InvestmentPropertiesPage() {
         </div>
 
         {/* Last Updated */}
-        <div className="text-center text-sm text-slate-500 mt-8">Last Updated: January 2026</div>
+        <div className="text-center text-sm text-slate-500 mt-8">Last Updated: December 26, 2026</div>
       </main>
       <RealScoutListings />
       <Footer />

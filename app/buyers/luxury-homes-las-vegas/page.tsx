@@ -41,7 +41,7 @@ const faqSchema = {
       name: "What is the luxury home market like in Las Vegas?",
       acceptedAnswer: {
         "@type": "Answer",
-        text: "Las Vegas luxury ($1M+) has appreciated 161% since 2015, making it #4 nationally for luxury growth. The December 2025 luxury median is $1.45M. Cash buyers represent approximately 60% of luxury transactions.",
+        text: "In November 2026, the median sale price in ZIP 89135, home to The Ridges and other Summerlin luxury enclaves, was $1,000,000, and 5 homes sold in The Ridges (Source: Rechat market data, November 2026). Ask Dr. Jan for current $1M+ figures for the area you're considering.",
       },
     },
     {
@@ -110,27 +110,23 @@ export default function LuxuryHomesPage() {
             <h2 className="text-3xl font-bold mb-8 text-center">
               Las Vegas Luxury Market Performance
             </h2>
-            <div className="grid md:grid-cols-4 gap-6 mb-8">
+            <div className="grid grid-cols-2 md:grid-cols-3 gap-6">
               <div className="text-center">
-                <div className="text-4xl font-bold text-amber-400 mb-2">+161%</div>
-                <div className="text-slate-300 text-sm">Appreciation Since 2015</div>
+                <div className="text-3xl font-bold text-blue-400 mb-1">$1,000,000</div>
+                <div className="text-slate-300 text-sm">Median Sale Price, ZIP 89135</div>
               </div>
               <div className="text-center">
-                <div className="text-4xl font-bold text-amber-400 mb-2">#4</div>
-                <div className="text-slate-300 text-sm">National Luxury Growth</div>
+                <div className="text-3xl font-bold text-blue-400 mb-1">5</div>
+                <div className="text-slate-300 text-sm">Homes Sold in The Ridges</div>
               </div>
               <div className="text-center">
-                <div className="text-4xl font-bold text-amber-400 mb-2">$1.45M</div>
-                <div className="text-slate-300 text-sm">Luxury Median (Dec 2025)</div>
-              </div>
-              <div className="text-center">
-                <div className="text-4xl font-bold text-amber-400 mb-2">60%</div>
-                <div className="text-slate-300 text-sm">Cash Transactions</div>
+                <div className="text-3xl font-bold text-blue-400 mb-1">50</div>
+                <div className="text-slate-300 text-sm">Homes Listed in The Ridges</div>
               </div>
             </div>
-            <p className="text-center text-slate-300">
-              Las Vegas luxury real estate continues to outperform national averages, driven by
-              California migration, favorable tax environment, and world-class amenities.
+            <p className="text-center text-slate-400 text-xs mt-6">November 2026, all residential · Source: Rechat market data, November 2026 · Ask Dr. Jan for current $1M+ figures</p>
+            <p className="text-center text-slate-300 mt-4">
+              Luxury buyers are drawn by California migration, Nevada's tax environment, and world-class amenities.
             </p>
           </section>
 
@@ -410,7 +406,7 @@ export default function LuxuryHomesPage() {
             </p>
           </section>
         </div>
-        <div className="text-center text-sm text-slate-500 mt-8">Last Updated: January 2026</div>
+        <div className="text-center text-sm text-slate-500 mt-8">Last Updated: December 26, 2026</div>
       </main>
       <RealScoutListings />
       <Footer />

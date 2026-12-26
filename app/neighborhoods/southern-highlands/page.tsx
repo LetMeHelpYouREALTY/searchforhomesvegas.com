@@ -9,7 +9,7 @@ import { withPageCanonical } from "@/lib/metadata";
 export const metadata: Metadata = withPageCanonical("/neighborhoods/southern-highlands", {
   title: "Southern Highlands | Las Vegas Golf Community",
   description:
-    "Find Southern Highlands homes with Nevada Properties. Dr. Jan Duffy specializes in this premier golf community. Median price $750K. Call (702) 500-1955.",
+    "Find Southern Highlands homes with Nevada Properties. Dr. Jan Duffy specializes in this premier golf community. Call (702) 500-1955.",
   keywords: [
     "Southern Highlands",
     "Southern Highlands homes for sale",
@@ -28,7 +28,7 @@ const faqSchema = {
       name: "What is the current median home price in Southern Highlands?",
       acceptedAnswer: {
         "@type": "Answer",
-        text: "As of January 2026, Southern Highlands' median home price is $750,000, up 7.2% year-over-year. Prices range from $500,000 for non-gated homes to over $3 million in guard-gated sections.",
+        text: "In November 2026, the median sale price in ZIP 89141, which includes Southern Highlands and nearby areas, was $497,450, down 3.8% from a year earlier, with 26 homes sold (Source: Rechat market data, November 2026, all residential). Homes in Southern Highlands' guard-gated sections can sell for much more than the ZIP-wide median.",
       },
     },
     {
@@ -96,26 +96,27 @@ export default function SouthernHighlandsPage() {
           {/* Market Stats */}
           <section className="mb-16 bg-slate-900 text-white rounded-2xl p-8 md:p-12 max-w-5xl mx-auto">
             <h2 className="text-2xl font-bold mb-8 text-center">
-              Southern Highlands Market | January 2026
+              Southern Highlands Area (ZIP 89141) | November 2026
             </h2>
             <div className="grid grid-cols-2 md:grid-cols-4 gap-6">
               <div className="text-center">
-                <div className="text-3xl font-bold text-blue-400 mb-1">$750,000</div>
-                <div className="text-slate-300 text-sm">Median Home Price</div>
+                <div className="text-3xl font-bold text-blue-400 mb-1">$497,450</div>
+                <div className="text-slate-300 text-sm">Median Sale Price</div>
               </div>
               <div className="text-center">
-                <div className="text-3xl font-bold text-green-400 mb-1">35 Days</div>
-                <div className="text-slate-300 text-sm">Avg. Days on Market</div>
+                <div className="text-3xl font-bold text-blue-400 mb-1">46</div>
+                <div className="text-slate-300 text-sm">Days on Market</div>
               </div>
               <div className="text-center">
-                <div className="text-3xl font-bold mb-1">156</div>
-                <div className="text-slate-300 text-sm">Active Listings</div>
+                <div className="text-3xl font-bold text-blue-400 mb-1">233</div>
+                <div className="text-slate-300 text-sm">Homes Listed for Sale</div>
               </div>
               <div className="text-center">
-                <div className="text-3xl font-bold text-green-400 mb-1">+7.2%</div>
-                <div className="text-slate-300 text-sm">YoY Appreciation</div>
+                <div className="text-3xl font-bold text-blue-400 mb-1">26</div>
+                <div className="text-slate-300 text-sm">Homes Sold in November</div>
               </div>
             </div>
+            <p className="text-center text-slate-400 text-xs mt-6">ZIP 89141 includes Southern Highlands and nearby areas. All residential · Source: Rechat market data, November 2026 · Small areas swing month to month</p>
           </section>
 
           {/* Main Content */}
@@ -286,11 +287,7 @@ export default function SouthernHighlandsPage() {
               </div>
 
               <p className="mt-8">
-                The Southern Highlands market currently shows <strong>156 active listings</strong> with
-                homes averaging <strong>35 days on market</strong>. The median price of <strong>$750,000</strong>
-                reflects strong appreciation of 7.2% year-over-year, driven by demand from buyers seeking
-                luxury without the premium prices of The Ridges or MacDonald Highlands. Properties range
-                from $500,000 in non-gated sections to over $3 million for golf course estates.
+                In November 2026, ZIP 89141, which includes Southern Highlands, had 233 homes listed for sale, and homes that sold spent about 46 days on market. The median sale price was $497,450 (Source: Rechat market data, November 2026, all residential). That ZIP-wide figure includes homes outside Southern Highlands; golf course estates and guard-gated homes sell for much more.
               </p>
               <p>
                 Choosing <strong>Berkshire Hathaway HomeServices</strong> for Southern Highlands means
@@ -329,9 +326,7 @@ export default function SouthernHighlandsPage() {
                   What is the current median home price in Southern Highlands?
                 </h3>
                 <p className="text-slate-600">
-                  As of January 2026, Southern Highlands' median home price is $750,000, up 7.2%
-                  year-over-year. Prices range from $500,000 for non-gated homes to over $3 million
-                  in guard-gated sections.
+                  In November 2026, the median sale price in ZIP 89141, which includes Southern Highlands and nearby areas, was $497,450, down 3.8% from a year earlier, with 26 homes sold (Source: Rechat market data, November 2026, all residential). Homes in Southern Highlands' guard-gated sections can sell for much more than the ZIP-wide median.
                 </p>
               </div>
               <div className="bg-white border border-slate-200 rounded-lg p-6">
@@ -388,7 +383,7 @@ export default function SouthernHighlandsPage() {
             </p>
           </section>
         </div>
-        <div className="text-center text-sm text-slate-500 mt-8">Last Updated: January 2026</div>
+        <div className="text-center text-sm text-slate-500 mt-8">Last Updated: December 26, 2026</div>
       </main>
       <RealScoutListings />
       <Footer />

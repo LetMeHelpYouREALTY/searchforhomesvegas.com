@@ -9,7 +9,7 @@ import { withPageCanonical } from "@/lib/metadata";
 export const metadata: Metadata = withPageCanonical("/neighborhoods/green-valley", {
   title: "Green Valley | Henderson Real Estate",
   description:
-    "Find Green Valley homes with Nevada Properties. Dr. Jan Duffy specializes in one of Henderson's older communities. Median price $520K. Call (702) 500-1955.",
+    "Find Green Valley homes with Nevada Properties. Dr. Jan Duffy specializes in one of Henderson's older communities. Call (702) 500-1955.",
   keywords: [
     "Green Valley",
     "Green Valley homes for sale",
@@ -28,7 +28,7 @@ const faqSchema = {
       name: "What is the current median home price in Green Valley?",
       acceptedAnswer: {
         "@type": "Answer",
-        text: "As of January 2026, Green Valley's median home price is $520,000, with 4.8% appreciation year-over-year. Prices range from $400,000 for smaller homes to over $1.2 million for luxury properties.",
+        text: "In November 2026, the median sale price in ZIP 89074, which covers part of Green Valley, was $407,500, down 10.6% from a year earlier, with 24 homes sold (Source: Rechat market data, November 2026, all residential). Homes range from townhomes to custom homes in Green Valley's luxury enclaves.",
       },
     },
     {
@@ -36,7 +36,7 @@ const faqSchema = {
       name: "How long do homes stay on the market in Green Valley?",
       acceptedAnswer: {
         "@type": "Answer",
-        text: "Green Valley homes average 26 days on market. Properties near The District at Green Valley Ranch and those with upgraded features often sell faster, sometimes within the first two weeks.",
+        text: "In November 2026, homes that sold in ZIP 89074 spent about 36 days on market (Source: Rechat market data, November 2026). Properties near The District at Green Valley Ranch and those with upgraded features often sell faster.",
       },
     },
     {
@@ -52,7 +52,7 @@ const faqSchema = {
       name: "Is Green Valley a good investment?",
       acceptedAnswer: {
         "@type": "Answer",
-        text: "Green Valley has shown consistent appreciation due to its prime Henderson location, established infrastructure, and ongoing demand from families seeking nearby public schools and safety. agents can provide detailed market analysis.",
+        text: "Green Valley's Henderson location, parks, and shopping near The District at Green Valley Ranch keep buyers interested. In November 2026, the median sale price in ZIP 89074, which covers part of Green Valley, was $407,500, down 10.6% from a year earlier (Source: Rechat market data, November 2026). Experienced local agents can provide detailed market analysis.",
       },
     },
   ],
@@ -96,26 +96,27 @@ export default function GreenValleyPage() {
           {/* Market Stats */}
           <section className="mb-16 bg-slate-900 text-white rounded-2xl p-8 md:p-12 max-w-5xl mx-auto">
             <h2 className="text-2xl font-bold mb-8 text-center">
-              Green Valley Real Estate Market | January 2026
+              Green Valley Area (ZIP 89074) | November 2026
             </h2>
             <div className="grid grid-cols-2 md:grid-cols-4 gap-6">
               <div className="text-center">
-                <div className="text-3xl font-bold text-blue-400 mb-1">$520,000</div>
-                <div className="text-slate-300 text-sm">Median Home Price</div>
+                <div className="text-3xl font-bold text-blue-400 mb-1">$407,500</div>
+                <div className="text-slate-300 text-sm">Median Sale Price</div>
               </div>
               <div className="text-center">
-                <div className="text-3xl font-bold text-green-400 mb-1">26 Days</div>
-                <div className="text-slate-300 text-sm">Avg. Days on Market</div>
+                <div className="text-3xl font-bold text-blue-400 mb-1">36</div>
+                <div className="text-slate-300 text-sm">Days on Market</div>
               </div>
               <div className="text-center">
-                <div className="text-3xl font-bold mb-1">187</div>
-                <div className="text-slate-300 text-sm">Active Listings</div>
+                <div className="text-3xl font-bold text-blue-400 mb-1">225</div>
+                <div className="text-slate-300 text-sm">Homes Listed for Sale</div>
               </div>
               <div className="text-center">
-                <div className="text-3xl font-bold text-green-400 mb-1">+4.8%</div>
-                <div className="text-slate-300 text-sm">YoY Appreciation</div>
+                <div className="text-3xl font-bold text-blue-400 mb-1">24</div>
+                <div className="text-slate-300 text-sm">Homes Sold in November</div>
               </div>
             </div>
+            <p className="text-center text-slate-400 text-xs mt-6">ZIP 89074 covers part of Green Valley. All residential · Source: Rechat market data, November 2026 · Small areas swing month to month</p>
           </section>
 
           {/* Main Content */}
@@ -263,11 +264,7 @@ export default function GreenValleyPage() {
               </div>
 
               <p className="mt-8">
-                The current Green Valley market shows <strong>187 active listings</strong> with homes
-                averaging <strong>26 days on market</strong>. The median price of <strong>$520,000</strong>
-                reflects the community's desirability and the premium buyers pay for established
-                neighborhoods. Properties range from well-maintained townhomes in the $400,000s to
-                custom homes exceeding $1.2 million in Green Valley's more luxury enclaves.
+                In November 2026, ZIP 89074, which covers part of Green Valley, had 225 homes listed for sale, and homes that sold spent about 36 days on market. The median sale price was $407,500 (Source: Rechat market data, November 2026, all residential). Homes range from townhomes to custom homes in Green Valley's luxury enclaves.
               </p>
               <p>
                 Working with a <strong>Berkshire Hathaway HomeServices</strong> agent in Green Valley
@@ -306,9 +303,7 @@ export default function GreenValleyPage() {
                   What is the current median home price in Green Valley?
                 </h3>
                 <p className="text-slate-600">
-                  As of January 2026, Green Valley's median home price is $520,000, with 4.8% appreciation
-                  year-over-year. Prices range from $400,000 for smaller homes to over $1.2 million for
-                  luxury properties.
+                  In November 2026, the median sale price in ZIP 89074, which covers part of Green Valley, was $407,500, down 10.6% from a year earlier, with 24 homes sold (Source: Rechat market data, November 2026, all residential). Homes range from townhomes to custom homes in Green Valley's luxury enclaves.
                 </p>
               </div>
               <div className="bg-white border border-slate-200 rounded-lg p-6">
@@ -316,8 +311,7 @@ export default function GreenValleyPage() {
                   How long do homes stay on the market in Green Valley?
                 </h3>
                 <p className="text-slate-600">
-                  Green Valley homes average 26 days on market. Properties near The District at Green Valley
-                  Ranch and those with upgraded features often sell faster, sometimes within the first two weeks.
+                  In November 2026, homes that sold in ZIP 89074 spent about 36 days on market (Source: Rechat market data, November 2026). Properties near The District at Green Valley Ranch and those with upgraded features often sell faster.
                 </p>
               </div>
               <div className="bg-white border border-slate-200 rounded-lg p-6">
@@ -335,9 +329,7 @@ export default function GreenValleyPage() {
                   Is Green Valley a good investment?
                 </h3>
                 <p className="text-slate-600">
-                  Green Valley has shown consistent appreciation due to its prime Henderson location,
-                  established infrastructure, and ongoing demand from families seeking nearby public schools and
-                  safety. agents can provide detailed market analysis.
+                  Green Valley's Henderson location, parks, and shopping near The District at Green Valley Ranch keep buyers interested. In November 2026, the median sale price in ZIP 89074, which covers part of Green Valley, was $407,500, down 10.6% from a year earlier (Source: Rechat market data, November 2026). Experienced local agents can provide detailed market analysis.
                 </p>
               </div>
             </div>
@@ -364,7 +356,7 @@ export default function GreenValleyPage() {
             </p>
           </section>
         </div>
-        <div className="text-center text-sm text-slate-500 mt-8">Last Updated: January 2026</div>
+        <div className="text-center text-sm text-slate-500 mt-8">Last Updated: December 26, 2026</div>
       </main>
       <RealScoutListings />
       <Footer />

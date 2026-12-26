@@ -138,8 +138,7 @@ export default function MarketInsightsPage() {
                   <li className="flex items-start">
                     <CheckCircle className="h-5 w-5 text-green-500 mr-2 mt-0.5 flex-shrink-0" />
                     <span className="text-slate-700">
-                      <strong>Henderson appreciation:</strong> Tech jobs driving Henderson home
-                      values up 5.1% YoY—outpacing valley average
+                      <strong>Henderson prices:</strong> November 2026 median sale price $472,375, down 6.5% from a year earlier (Rechat market data)
                     </span>
                   </li>
                   <li className="flex items-start">
@@ -283,8 +282,7 @@ export default function MarketInsightsPage() {
                   </span>
                 </div>
                 <p className="text-slate-600 text-sm mb-3">
-                  Tech corridor growth, safety rankings, and quality of life driving consistent demand.
-                  Expect continued 4-6% appreciation.
+                  Tech corridor growth and parks, trails and shopping keep buyers interested. November 2026 median sale price: $472,375 (Rechat market data).
                 </p>
                 <div className="text-sm text-slate-500">
                   Hot areas: Inspirada, MacDonald Highlands, Green Valley Ranch
@@ -383,7 +381,7 @@ export default function MarketInsightsPage() {
                     <CheckCircle className="h-5 w-5 mr-2 mt-0.5 flex-shrink-0" />
                     <span>
                       <strong>Price correctly:</strong> Overpriced homes sit; correctly priced
-                      homes sell in under 30 days
+                      homes sell faster
                     </span>
                   </li>
                   <li className="flex items-start">
@@ -448,7 +446,7 @@ export default function MarketInsightsPage() {
             </div>
           </section>
         </div>
-        <div className="text-center text-sm text-slate-500 mt-8">Last Updated: January 2026</div>
+        <div className="text-center text-sm text-slate-500 mt-8">Last Updated: December 26, 2026</div>
       </main>
       <RealScoutListings />
       <Footer />

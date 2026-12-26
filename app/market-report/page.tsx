@@ -106,43 +106,43 @@ export default function MarketReportPage() {
             <h2 className="text-3xl font-bold text-slate-900 mb-8 text-center">
               Market Data by Area
             </h2>
-            <p className="text-slate-500 text-sm text-center mb-6">Area figures below are earlier 2026 estimates and are not updated monthly. Call Dr. Jan for current numbers for your neighborhood.</p>
+            <p className="text-slate-500 text-sm text-center mb-6">November 2026, all residential · Source: Rechat market data. ZIP-code rows cover wider areas than the named neighborhood, and small areas swing month to month.</p>
             <div className="grid md:grid-cols-2 lg:grid-cols-3 gap-6">
               {[
                 {
                   area: "Henderson",
-                  median: "$485,000",
-                  change: "+5.1%",
-                  dom: 24,
+                  median: "$472,375",
+                  change: "-6.5%",
+                  dom: 37,
+                  trend: "down",
+                },
+                {
+                  area: "Summerlin (ZIP 89138)",
+                  median: "$730,000",
+                  change: "+11.5%",
+                  dom: 42,
                   trend: "up",
                 },
                 {
-                  area: "Summerlin",
-                  median: "$625,000",
-                  change: "+6.8%",
-                  dom: 22,
-                  trend: "up",
+                  area: "City of Las Vegas",
+                  median: "$427,500",
+                  change: "-1.7%",
+                  dom: 35,
+                  trend: "down",
                 },
                 {
                   area: "North Las Vegas",
-                  median: "$385,000",
-                  change: "+3.2%",
-                  dom: 32,
-                  trend: "up",
-                },
-                {
-                  area: "Southern Highlands",
-                  median: "$750,000",
-                  change: "+7.2%",
+                  median: "$408,000",
+                  change: "-4.0%",
                   dom: 35,
-                  trend: "up",
+                  trend: "down",
                 },
                 {
-                  area: "Luxury ($1M+)",
-                  median: "$1,200,000",
-                  change: "+8.5%",
-                  dom: 45,
-                  trend: "up",
+                  area: "Southern Highlands area (ZIP 89141)",
+                  median: "$497,450",
+                  change: "-3.8%",
+                  dom: 46,
+                  trend: "down",
                 },
               ].map((item) => (
                 <div
@@ -156,7 +156,7 @@ export default function MarketReportPage() {
                       <span className="font-semibold text-slate-900">{item.median}</span>
                     </div>
                     <div className="flex justify-between">
-                      <span className="text-slate-600">YoY Change</span>
+                      <span className="text-slate-600">Change From a Year Ago</span>
                       <span
                         className={`font-semibold ${item.trend === "up" ? "text-green-600" : "text-red-600"}`}
                       >
@@ -196,7 +196,7 @@ export default function MarketReportPage() {
                 <ul className="space-y-2 text-slate-600">
                   <li>• More inventory = more choices</li>
                   <li>• Negotiating power is returning</li>
-                  <li>• Interest rates stabilizing around 6.5%</li>
+                  <li>• Mortgage rates change weekly; ask a lender for a current quote</li>
                   <li>• New construction offering incentives</li>
                 </ul>
               </div>
@@ -245,10 +245,9 @@ export default function MarketReportPage() {
                 <div className="bg-blue-100 rounded-full p-4 w-16 h-16 mx-auto mb-4 flex items-center justify-center">
                   <BarChart className="h-8 w-8 text-blue-600" />
                 </div>
-                <h3 className="font-bold text-lg mb-2">Luxury Strength</h3>
+                <h3 className="font-bold text-lg mb-2">Luxury Homes</h3>
                 <p className="text-slate-600 text-sm">
-                  The $1M+ segment showing strongest appreciation at 8.5% YoY. The Ridges and
-                  Southern Highlands leading the luxury market.
+                  In November 2026, 5 homes sold in The Ridges and 50 were listed for sale (Source: Rechat market data). Ask Dr. Jan for current $1M+ figures.
                 </p>
               </div>
             </div>
@@ -263,7 +262,7 @@ export default function MarketReportPage() {
               {[
                 {
                   q: "Is now a good time to buy in Las Vegas?",
-                  a: "Yes. With more inventory, returning negotiating power, and stable interest rates, buyers have more options than they've had in years. Well-priced homes are still moving quickly, but you won't face the bidding wars of 2021-2022.",
+                  a: "Yes. With more inventory, and returning negotiating power, buyers have more options than they've had in years. Well-priced homes are still moving quickly, but you won't face the bidding wars of 2021-2022.",
                 },
                 {
                   q: "Should I wait for prices to drop?",
@@ -275,7 +274,7 @@ export default function MarketReportPage() {
                 },
                 {
                   q: "What's happening with interest rates?",
-                  a: "Rates have stabilized around 6.5% for conventional loans. Many buyers are using builder incentives or rate buydowns to achieve effective rates in the low 5% range. VA and FHA options remain competitive.",
+                  a: "Mortgage rates change weekly, so ask a lender for a current quote. Some buyers use builder incentives or rate buydowns to lower their payment. VA and FHA options remain available.",
                 },
               ].map((faq, index) => (
                 <div key={index} className="bg-slate-50 rounded-lg p-6">
@@ -309,7 +308,7 @@ export default function MarketReportPage() {
         </div>
 
         {/* Last Updated */}
-        <div className="text-center text-sm text-slate-500 mt-8">Last Updated: January 2026</div>
+        <div className="text-center text-sm text-slate-500 mt-8">Last Updated: December 26, 2026</div>
       </main>
       <RealScoutListings />
       <Footer />

@@ -83,12 +83,12 @@ const buyingSteps = [
 ];
 
 const neighborhoods = [
-  { name: "Summerlin", price: "$625K", description: "Master-planned community with Red Rock views" },
-  { name: "Henderson", price: "$485K", description: "Master-planned communities and parks" },
-  { name: "Green Valley", price: "$520K", description: "Established with mature landscaping" },
-  { name: "The Ridges", price: "$2.5M", description: "Ultra-luxury guard-gated estates" },
-  { name: "North Las Vegas", price: "$385K", description: "Affordable new construction" },
-  { name: "Southern Highlands", price: "$750K", description: "Golf course community" },
+  { name: "Summerlin", price: "$730K (ZIP 89138)", description: "Master-planned community with Red Rock views" },
+  { name: "Henderson", price: "$472K", description: "Master-planned communities and parks" },
+  { name: "Green Valley", price: "$407.5K (ZIP 89074)", description: "Mature landscaping and golf courses" },
+  { name: "The Ridges", price: "Ask for comps", description: "Ultra-luxury guard-gated estates" },
+  { name: "North Las Vegas", price: "$408K", description: "Affordable new construction" },
+  { name: "Southern Highlands", price: "$497K (ZIP 89141)", description: "Golf course community" },
 ];
 
 export default function BuyersPage() {
@@ -211,7 +211,7 @@ export default function BuyersPage() {
               Las Vegas offers diverse neighborhoods for every lifestyle and budget. Whether you're 
               seeking luxury estates in guard-gated communities, family homes near nearby public schools, 
               or affordable new construction, Dr. Jan helps you find the perfect neighborhood. Here's 
-              a quick guide to median prices and what each area offers.
+              a quick guide to November 2026 median sale prices (Rechat market data; ZIP-code figures cover wider areas) and what each area offers.
             </p>
             <div className="grid md:grid-cols-2 lg:grid-cols-3 gap-4">
               {neighborhoods.map((neighborhood) => (
@@ -465,7 +465,7 @@ export default function BuyersPage() {
         </div>
 
         {/* Last Updated */}
-        <div className="text-center text-sm text-slate-500 mt-8">Last Updated: January 2026</div>
+        <div className="text-center text-sm text-slate-500 mt-8">Last Updated: December 26, 2026</div>
       </main>
       <RealScoutListings />
       <Footer />

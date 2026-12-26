@@ -9,7 +9,7 @@ import { withPageCanonical } from "@/lib/metadata";
 export const metadata: Metadata = withPageCanonical("/neighborhoods/mountains-edge", {
   title: "Mountains Edge | Southwest Las Vegas",
   description:
-    "Find Mountains Edge homes with Nevada Properties. Dr. Jan Duffy specializes in this southwest Las Vegas community. Median price $475K. Call (702) 500-1955.",
+    "Find Mountains Edge homes with Nevada Properties. Dr. Jan Duffy specializes in this southwest Las Vegas community. Call (702) 500-1955.",
   keywords: [
     "Mountains Edge",
     "Mountains Edge homes for sale",
@@ -28,7 +28,7 @@ const faqSchema = {
       name: "What is the current median home price in Mountains Edge?",
       acceptedAnswer: {
         "@type": "Answer",
-        text: "As of January 2026, Mountains Edge's median home price is $475,000, up 4.5% year-over-year. Prices range from $380,000 for smaller homes to over $750,000 for larger properties with mountain and Strip views.",
+        text: "In November 2026, the median sale price in ZIP 89178, which includes Mountains Edge, was $469,750, up 16.0% from a year earlier, with 23 homes sold (Source: Rechat market data, November 2026, all residential). Small areas can swing a lot from month to month.",
       },
     },
     {
@@ -96,26 +96,27 @@ export default function MountainsEdgePage() {
           {/* Market Stats */}
           <section className="mb-16 bg-slate-900 text-white rounded-2xl p-8 md:p-12 max-w-5xl mx-auto">
             <h2 className="text-2xl font-bold mb-8 text-center">
-              Mountains Edge Market | January 2026
+              Mountains Edge Area (ZIP 89178) | November 2026
             </h2>
             <div className="grid grid-cols-2 md:grid-cols-4 gap-6">
               <div className="text-center">
-                <div className="text-3xl font-bold text-blue-400 mb-1">$475,000</div>
-                <div className="text-slate-300 text-sm">Median Home Price</div>
+                <div className="text-3xl font-bold text-blue-400 mb-1">$469,750</div>
+                <div className="text-slate-300 text-sm">Median Sale Price</div>
               </div>
               <div className="text-center">
-                <div className="text-3xl font-bold text-green-400 mb-1">27 Days</div>
-                <div className="text-slate-300 text-sm">Avg. Days on Market</div>
+                <div className="text-3xl font-bold text-blue-400 mb-1">37</div>
+                <div className="text-slate-300 text-sm">Days on Market</div>
               </div>
               <div className="text-center">
-                <div className="text-3xl font-bold mb-1">234</div>
-                <div className="text-slate-300 text-sm">Active Listings</div>
+                <div className="text-3xl font-bold text-blue-400 mb-1">209</div>
+                <div className="text-slate-300 text-sm">Homes Listed for Sale</div>
               </div>
               <div className="text-center">
-                <div className="text-3xl font-bold text-green-400 mb-1">+4.5%</div>
-                <div className="text-slate-300 text-sm">YoY Appreciation</div>
+                <div className="text-3xl font-bold text-blue-400 mb-1">23</div>
+                <div className="text-slate-300 text-sm">Homes Sold in November</div>
               </div>
             </div>
+            <p className="text-center text-slate-400 text-xs mt-6">ZIP 89178 includes Mountains Edge. All residential · Source: Rechat market data, November 2026 · Small areas swing month to month</p>
           </section>
 
           {/* Main Content */}
@@ -169,10 +170,7 @@ export default function MountainsEdgePage() {
                     <h4 className="font-bold text-slate-900 text-lg">Exceptional Value</h4>
                   </div>
                   <p className="text-slate-600">
-                    Mountains Edge's median price of $475,000 is roughly $150,000 less than Summerlin
-                    and $50,000 less than Henderson for comparable homes. Buyers get modern
-                    construction, master-planned amenities, and mountain views at prices that
-                    allow for better financial flexibility. It's affordable luxury done right.
+                    In November 2026, the median sale price was $469,750 in ZIP 89178, which includes Mountains Edge, compared with $730,000 in Summerlin's ZIP 89138 and $472,375 in Henderson (Source: Rechat market data, November 2026). Buyers get modern construction, master-planned amenities, and mountain views at prices that allow for better financial flexibility.
                   </p>
                 </div>
               </div>
@@ -284,11 +282,7 @@ export default function MountainsEdgePage() {
               </div>
 
               <p className="mt-8">
-                The current market shows <strong>234 active listings</strong> with homes averaging
-                <strong> 27 days on market</strong>. The median price of <strong>$475,000</strong>
-                represents steady 4.5% year-over-year appreciation—sustainable growth that suggests
-                continuing value. Properties range from $380,000 for entry-level homes to over
-                $750,000 for larger properties with premium views and upgraded features.
+                In November 2026, ZIP 89178, which includes Mountains Edge, had 209 homes listed for sale, and homes that sold spent about 37 days on market. The median sale price was $469,750 (Source: Rechat market data, November 2026, all residential). Homes range from entry-level houses to larger homes with premium views and upgraded features.
               </p>
               <p>
                 Working with <strong>Berkshire Hathaway HomeServices</strong> in Mountains Edge means
@@ -327,9 +321,7 @@ export default function MountainsEdgePage() {
                   What is the current median home price in Mountains Edge?
                 </h3>
                 <p className="text-slate-600">
-                  As of January 2026, Mountains Edge's median home price is $475,000, up 4.5%
-                  year-over-year. Prices range from $380,000 for smaller homes to over $750,000
-                  for larger properties with mountain and Strip views.
+                  In November 2026, the median sale price in ZIP 89178, which includes Mountains Edge, was $469,750, up 16.0% from a year earlier, with 23 homes sold (Source: Rechat market data, November 2026, all residential). Small areas can swing a lot from month to month.
                 </p>
               </div>
               <div className="bg-white border border-slate-200 rounded-lg p-6">
@@ -387,7 +379,7 @@ export default function MountainsEdgePage() {
             </p>
           </section>
         </div>
-        <div className="text-center text-sm text-slate-500 mt-8">Last Updated: January 2026</div>
+        <div className="text-center text-sm text-slate-500 mt-8">Last Updated: December 26, 2026</div>
       </main>
       <RealScoutListings />
       <Footer />

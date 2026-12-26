@@ -16,7 +16,7 @@ import {
 export const metadata: Metadata = withPageCanonical("/neighborhoods/summerlin", {
   title: "Summerlin | Las Vegas Luxury Real Estate",
   description:
-    "Find Summerlin homes with Nevada Properties. Dr. Jan Duffy offers expert guidance in Las Vegas's premier master-planned community. Median price $625K. Call (702) 500-1955.",
+    "Find Summerlin homes with Nevada Properties. Dr. Jan Duffy offers expert guidance in Las Vegas's premier master-planned community. Call (702) 500-1955.",
   keywords: [
     "Summerlin",
     "Summerlin homes for sale",
@@ -38,12 +38,12 @@ const summerlinFaqs = [
   {
     question: "What is the current median home price in Summerlin?",
     answer:
-      "As of January 2026, the median home price in Summerlin is $625,000, representing a 6.8% increase year-over-year. Luxury homes in The Ridges and other guard-gated communities can exceed $2 million.",
+      "In November 2026, the median sale price was $1,000,000 in ZIP 89135 (35 homes sold) and $730,000 in ZIP 89138 (43 homes sold). These ZIP codes cover much of Summerlin, and small areas can swing a lot from month to month. Source: Rechat market data, November 2026, all residential. Luxury homes in The Ridges and other guard-gated communities can exceed $2 million.",
   },
   {
     question: "How long do homes stay on the market in Summerlin?",
     answer:
-      "Summerlin homes currently average 22 days on market. Well-priced homes in desirable villages often receive multiple offers within the first week.",
+      "In November 2026, homes that sold spent about 45 days on market in ZIP 89135 and 42 days in ZIP 89138 (Source: Rechat market data, November 2026). Well-priced, well-prepared homes still tend to sell faster.",
   },
   {
     question: "What makes Summerlin different from other Las Vegas communities?",
@@ -108,26 +108,27 @@ export default function SummerlinPage() {
           {/* Market Stats */}
           <section className="mb-16 bg-slate-900 text-white rounded-2xl p-8 md:p-12 max-w-5xl mx-auto">
             <h2 className="text-2xl font-bold mb-8 text-center">
-              Summerlin Real Estate Market | January 2026
+              Summerlin-Area ZIP Codes | November 2026
             </h2>
             <div className="grid grid-cols-2 md:grid-cols-4 gap-6">
               <div className="text-center">
-                <div className="text-3xl font-bold text-blue-400 mb-1">$625,000</div>
-                <div className="text-slate-300 text-sm">Median Home Price</div>
+                <div className="text-3xl font-bold text-blue-400 mb-1">$1,000,000</div>
+                <div className="text-slate-300 text-sm">Median Sale Price, ZIP 89135</div>
               </div>
               <div className="text-center">
-                <div className="text-3xl font-bold text-green-400 mb-1">22 Days</div>
-                <div className="text-slate-300 text-sm">Avg. Days on Market</div>
+                <div className="text-3xl font-bold text-blue-400 mb-1">35</div>
+                <div className="text-slate-300 text-sm">Homes Sold, ZIP 89135</div>
               </div>
               <div className="text-center">
-                <div className="text-3xl font-bold mb-1">342</div>
-                <div className="text-slate-300 text-sm">Active Listings</div>
+                <div className="text-3xl font-bold text-blue-400 mb-1">$730,000</div>
+                <div className="text-slate-300 text-sm">Median Sale Price, ZIP 89138</div>
               </div>
               <div className="text-center">
-                <div className="text-3xl font-bold text-green-400 mb-1">+6.8%</div>
-                <div className="text-slate-300 text-sm">YoY Appreciation</div>
+                <div className="text-3xl font-bold text-blue-400 mb-1">43</div>
+                <div className="text-slate-300 text-sm">Homes Sold, ZIP 89138</div>
               </div>
             </div>
+            <p className="text-center text-slate-400 text-xs mt-6">ZIP codes 89135 and 89138 cover much of Summerlin. All residential · Source: Rechat market data, November 2026 · Small areas swing month to month</p>
           </section>
 
           {/* Main Content */}
@@ -279,11 +280,7 @@ export default function SummerlinPage() {
               </div>
 
               <p className="mt-8">
-                The current Summerlin real estate market shows strong demand with <strong>342 active listings</strong> and
-                an average of just <strong>22 days on market</strong>. The median home price of <strong>$625,000</strong> represents
-                solid appreciation while still offering value compared to similar communities in California.
-                Buyers relocating from the West Coast find that Summerlin delivers a comparable lifestyle at
-                a fraction of the cost—with no state income tax.
+                In November 2026, ZIP 89135 had 320 homes listed for sale and ZIP 89138 had 308. Homes that sold spent about 45 and 42 days on market, and the median sale prices were $1,000,000 and $730,000 (Source: Rechat market data, November 2026, all residential). Buyers relocating from the West Coast find that Summerlin delivers a comparable lifestyle with no state income tax.
               </p>
               <p>
                 Working with a <strong>Berkshire Hathaway HomeServices</strong> agent gives you access to listings
@@ -321,9 +318,7 @@ export default function SummerlinPage() {
                   What is the current median home price in Summerlin?
                 </h3>
                 <p className="text-slate-600">
-                  As of January 2026, the median home price in Summerlin is $625,000, representing a 6.8%
-                  increase year-over-year. Luxury homes in The Ridges and other guard-gated communities
-                  can exceed $2 million.
+                  In November 2026, the median sale price was $1,000,000 in ZIP 89135 (35 homes sold) and $730,000 in ZIP 89138 (43 homes sold). These ZIP codes cover much of Summerlin, and small areas can swing a lot from month to month. Source: Rechat market data, November 2026, all residential. Luxury homes in The Ridges and other guard-gated communities can exceed $2 million.
                 </p>
               </div>
               <div className="bg-white border border-slate-200 rounded-lg p-6">
@@ -331,8 +326,7 @@ export default function SummerlinPage() {
                   How long do homes stay on the market in Summerlin?
                 </h3>
                 <p className="text-slate-600">
-                  Summerlin homes currently average 22 days on market. Well-priced homes in desirable villages often receive multiple
-                  offers within the first week.
+                  In November 2026, homes that sold spent about 45 days on market in ZIP 89135 and 42 days in ZIP 89138 (Source: Rechat market data, November 2026). Well-priced, well-prepared homes still tend to sell faster.
                 </p>
               </div>
               <div className="bg-white border border-slate-200 rounded-lg p-6">
@@ -380,7 +374,7 @@ export default function SummerlinPage() {
             </p>
           </section>
         </div>
-        <div className="text-center text-sm text-slate-500 mt-8">Last Updated: January 2026</div>
+        <div className="text-center text-sm text-slate-500 mt-8">Last Updated: December 26, 2026</div>
       </main>
       <RealScoutListings />
       <Footer />

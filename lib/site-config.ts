@@ -34,7 +34,6 @@ export const officeInfo = {
 };
 
 // Las Vegas valley market statistics, November 2026 (Las Vegas REALTORS®, released Dec 8, 2026).
-// Other areas below are older January 2026 estimates.
 export const marketStats = {
   lastUpdated: "November 2026",
   lasVegas: {
@@ -47,28 +46,6 @@ export const marketStats = {
     activeListings: 7753,
     closedSales: 1602,
     inventoryMonths: 7, // "nearly a seven-month supply"
-  },
-  henderson: {
-    medianPrice: 485000,
-    medianPriceFormatted: "$485,000",
-    yearOverYearChange: "+5.1%",
-    daysOnMarket: 24,
-    activeListings: 1280,
-  },
-  summerlin: {
-    medianPrice: 625000,
-    medianPriceFormatted: "$625,000",
-    yearOverYearChange: "+6.8%",
-    daysOnMarket: 22,
-    luxuryMedian: 1200000,
-    luxuryMedianFormatted: "$1.2M",
-  },
-  luxury: {
-    medianPrice: 1200000,
-    medianPriceFormatted: "$1.2M",
-    activeListings: 890,
-    daysOnMarket: 45,
-    pricePerSqFt: 385,
   },
 };
 

@@ -283,7 +283,7 @@ export default function HomeValuationPage() {
                 <MapPin className="h-8 w-8 text-blue-600 mb-4" />
                 <h3 className="font-bold text-slate-900 mb-2">Location & Neighborhood</h3>
                 <p className="text-slate-600 text-sm">
-                  Summerlin commands 20-40% premiums over comparable homes in other areas. School
+                  Location matters: in November 2026 the median sale price was $730,000 in Summerlin's ZIP 89138 and $408,000 in North Las Vegas (Rechat market data). School
                   zones, HOA quality, and proximity to amenities significantly impact value.
                 </p>
               </div>
@@ -299,7 +299,7 @@ export default function HomeValuationPage() {
                 <TrendingUp className="h-8 w-8 text-blue-600 mb-4" />
                 <h3 className="font-bold text-slate-900 mb-2">Upgrades & Condition</h3>
                 <p className="text-slate-600 text-sm">
-                  Updated kitchens and bathrooms return 60-80% of investment. Flooring, paint,
+                  Updated kitchens and bathrooms can recover part of their cost at sale. Flooring, paint,
                   fixtures, and overall maintenance affect buyer perception and offers.
                 </p>
               </div>
@@ -314,7 +314,7 @@ export default function HomeValuationPage() {
                 <Calculator className="h-8 w-8 text-blue-600 mb-4" />
                 <h3 className="font-bold text-slate-900 mb-2">Lot Characteristics</h3>
                 <p className="text-slate-600 text-sm">
-                  Lot size, views, privacy, and outdoor features like pools add 5-15% to value.
+                  Lot size, views, privacy, and outdoor features like pools can add to value.
                   Corner lots, cul-de-sacs, and premium positions command higher prices.
                 </p>
               </div>
@@ -332,31 +332,31 @@ export default function HomeValuationPage() {
           {/* Neighborhood Values */}
           <section className="max-w-5xl mx-auto mb-16">
             <h2 className="text-3xl font-bold text-slate-900 mb-8 text-center">
-              Las Vegas Neighborhood Home Values | January 2026
+              Las Vegas Area Home Values | November 2026
             </h2>
             <div className="overflow-x-auto">
               <table className="w-full bg-white border border-slate-200 rounded-lg">
                 <thead className="bg-slate-50">
                   <tr>
                     <th className="px-6 py-3 text-left text-sm font-semibold text-slate-900">Neighborhood</th>
-                    <th className="px-6 py-3 text-left text-sm font-semibold text-slate-900">Median Price</th>
-                    <th className="px-6 py-3 text-left text-sm font-semibold text-slate-900">YoY Change</th>
-                    <th className="px-6 py-3 text-left text-sm font-semibold text-slate-900">Avg $/SqFt</th>
+                    <th className="px-6 py-3 text-left text-sm font-semibold text-slate-900">Median Sale Price</th>
+                    <th className="px-6 py-3 text-left text-sm font-semibold text-slate-900">vs. a Year Ago</th>
+                    <th className="px-6 py-3 text-left text-sm font-semibold text-slate-900">Price per Sq Ft</th>
                   </tr>
                 </thead>
                 <tbody>
                   {[
-                    { area: "Summerlin", price: "$625,000", change: "+6.8%", sqft: "$285" },
-                    { area: "Henderson", price: "$485,000", change: "+5.1%", sqft: "$245" },
-                    { area: "Green Valley", price: "$520,000", change: "+4.5%", sqft: "$255" },
-                    { area: "Southern Highlands", price: "$750,000", change: "+5.5%", sqft: "$295" },
-                    { area: "North Las Vegas", price: "$385,000", change: "+3.2%", sqft: "$210" },
-                    { area: "Centennial Hills", price: "$495,000", change: "+4.8%", sqft: "$240" },
+                    { area: "Summerlin (ZIP 89138)", price: "$730,000", change: "+11.5%", sqft: "$353" },
+                    { area: "Henderson", price: "$472,375", change: "-6.5%", sqft: "$257" },
+                    { area: "Green Valley area (ZIP 89074)", price: "$407,500", change: "-10.6%", sqft: "$260" },
+                    { area: "Southern Highlands area (ZIP 89141)", price: "$497,450", change: "-3.8%", sqft: "$227" },
+                    { area: "North Las Vegas", price: "$408,000", change: "-4.0%", sqft: "$217" },
+                    { area: "Centennial Hills area (ZIP 89149)", price: "$564,888", change: "+29.1%", sqft: "$249" },
                   ].map((row, index) => (
                     <tr key={row.area} className={index % 2 === 0 ? "bg-white" : "bg-slate-50"}>
                       <td className="px-6 py-4 font-medium text-slate-900">{row.area}</td>
                       <td className="px-6 py-4 text-slate-700">{row.price}</td>
-                      <td className="px-6 py-4 text-green-600 font-medium">{row.change}</td>
+                      <td className="px-6 py-4 text-slate-700 font-medium">{row.change}</td>
                       <td className="px-6 py-4 text-slate-700">{row.sqft}</td>
                     </tr>
                   ))}
@@ -364,7 +364,7 @@ export default function HomeValuationPage() {
               </table>
             </div>
             <p className="text-center text-slate-500 text-sm mt-4">
-              Values represent single-family homes. Your specific home may vary based on features and condition.
+              November 2026, all residential (houses, condos and townhomes) · Source: Rechat market data, November 2026. ZIP-code rows cover wider areas than the named community and swing month to month. Your specific home may vary based on features and condition.
             </p>
           </section>
 
@@ -488,7 +488,7 @@ export default function HomeValuationPage() {
         </div>
 
         {/* Last Updated */}
-        <div className="text-center text-sm text-slate-500 mt-8">Last Updated: January 2026</div>
+        <div className="text-center text-sm text-slate-500 mt-8">Last Updated: December 26, 2026</div>
       </main>
       <RealScoutListings />
       <Footer />
