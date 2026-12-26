@@ -64,7 +64,7 @@ export const FAQ_BY_PAGE_TYPE: Record<string, FAQ[]> = {
     { question: "What's the fastest way to find a home before it sells?",
       answer: "Sign up for a personalized RealScout search. Dr. Jan sets up automated alerts matched to your exact criteria — you get notified the moment a qualifying home hits the market, often before buyers using public portals even see it." },
     { question: "What is the current Las Vegas market like for buyers?",
-      answer: "As of 2026, Las Vegas has about 2.1 months of inventory — a slight seller's advantage, but more balanced than the frenzy of 2021–2022. Well-priced homes under $500K still see multiple offers. Over $700K, buyers have more negotiating room. Dr. Jan adjusts strategy by price point and neighborhood." },
+      answer: "In November 2026, the Las Vegas valley had nearly a seven-month supply of homes, up from five months a year earlier (Las Vegas REALTORS®). That gives buyers more homes to choose from and more room to negotiate, and the median single-family price of $476,000 was 2.7% below a year earlier. Dr. Jan adjusts strategy by price point and neighborhood." },
     { question: "Do I need a pre-approval before I start looking?",
       answer: "Not to start looking — but you'll need one before making an offer. Dr. Jan recommends getting pre-approved early so you're ready to move fast on good properties. She works with trusted local lenders who can turn pre-approvals around in 24 hours." },
     { question: "Are there homes available under $400K in Las Vegas?",

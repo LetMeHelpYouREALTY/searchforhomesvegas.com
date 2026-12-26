@@ -33,17 +33,20 @@ export const officeInfo = {
   phoneTel: "tel:+17025001955",
 };
 
-// Market Statistics (Updated January 2026)
+// Las Vegas valley market statistics, November 2026 (Las Vegas REALTORS®, released Dec 8, 2026).
+// Other areas below are older January 2026 estimates.
 export const marketStats = {
-  lastUpdated: "January 2026",
+  lastUpdated: "November 2026",
   lasVegas: {
-    medianPrice: 450000,
-    medianPriceFormatted: "$450,000",
-    yearOverYearChange: "+4.2%",
-    daysOnMarket: 28,
-    activeListings: 4850,
-    closedSales: 2340,
-    inventoryMonths: 2.1,
+    source: "Las Vegas REALTORS®",
+    medianPrice: 476000,
+    medianPriceFormatted: "$476,000",
+    yearOverYearChange: "-2.7%",
+    medianCondoPriceFormatted: "$263,500",
+    soldWithin60DaysPct: 69.2,
+    activeListings: 7753,
+    closedSales: 1602,
+    inventoryMonths: 7, // "nearly a seven-month supply"
   },
   henderson: {
     medianPrice: 485000,
@@ -273,7 +276,7 @@ export const commonFAQs = {
     {
       question: "How long will it take to sell my home?",
       answer:
-        "Currently, well-priced homes in Las Vegas are selling in an average of 28 days. Luxury homes may take longer (45+ days). Pricing strategy is crucial—overpriced homes can sit for months.",
+        "In November 2026, 69.2% of Las Vegas valley homes sold within 60 days (Las Vegas REALTORS®). Luxury homes may take longer. Pricing strategy is crucial—overpriced homes can sit for months.",
     },
     {
       question: "What do I need to do to prepare my home for sale?",

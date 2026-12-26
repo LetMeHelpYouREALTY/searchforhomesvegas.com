@@ -97,8 +97,8 @@ export default function InvestmentPropertiesPage() {
               </div>
               <div className="text-center">
                 <TrendingUp className="h-12 w-12 text-blue-400 mx-auto mb-3" />
-                <h3 className="font-bold mb-1">Strong Appreciation</h3>
-                <p className="text-slate-400 text-sm">+4.2% YoY in 2025</p>
+                <h3 className="font-bold mb-1">Valley Median $476K</h3>
+                <p className="text-slate-400 text-sm">Single-family, Nov 2026 (Las Vegas REALTORS®)</p>
               </div>
               <div className="text-center">
                 <Building className="h-12 w-12 text-purple-400 mx-auto mb-3" />

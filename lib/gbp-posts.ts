@@ -18,24 +18,24 @@ export interface GBPPost {
 // Template posts - Rotate these weekly
 export const gbpPostTemplates: GBPPost[] = [
   {
-    id: "market-update-jan-2026",
+    id: "market-update-nov-2026",
     type: "update",
-    title: "Las Vegas Real Estate Market Update - January 2026",
-    content: `The Las Vegas housing market remains strong heading into 2026! Here's what buyers and sellers need to know:
+    title: "Las Vegas Real Estate Market Update - November 2026",
+    content: `Here's what Las Vegas valley buyers and sellers need to know from the November 2026 numbers (Source: Las Vegas REALTORS®):
 
-📊 Median home price: $450,000 (+4.2% YoY)
-🏠 Active listings: 4,850 homes
-⏱️ Average days on market: 28 days
-📈 Inventory: 2.1 months (seller's market)
+📊 Median single-family price: $476,000 (down 2.7% from a year ago)
+🏠 Homes listed without offers: 7,753 (up 10.2% from a year ago)
+⏱️ 69.2% of homes sold within 60 days
+📈 Supply: nearly seven months (five months a year ago), so buyers have more choices
 
-Whether you're buying your first home in Henderson, selling in Summerlin, or looking at 55+ communities like Sun City, now is a great time to make your move.
+Whether you're buying your first home in Henderson, selling in Summerlin, or looking at 55+ communities like Sun City, pricing and negotiation matter more than ever.
 
 Call Dr. Jan Duffy at (702) 500-1955 for a free market analysis of your home or neighborhood.`,
     cta: {
       text: "Get Free Market Analysis",
       url: "https://heyberkshire.com/home-valuation",
     },
-    publishDate: "2026-01-20",
+    publishDate: "2026-12-26",
     keywords: ["Las Vegas real estate", "Henderson homes", "Summerlin", "55+ communities", "market update"],
   },
   {
@@ -118,10 +118,10 @@ Call (702) 500-1955 to start your homeownership journey.`,
 4️⃣ Address minor repairs before listing
 5️⃣ Work with an agent who knows your neighborhood
 
-Current seller stats:
-📈 +4.2% appreciation YoY
-⏱️ 28 days average time to sell
-💰 98.5% list-to-sale ratio
+Las Vegas valley, November 2026 (Las Vegas REALTORS®):
+📉 Median single-family price $476,000, down 2.7% from a year ago
+⏱️ 69.2% of homes sold within 60 days
+💰 26.7% of sales were cash
 
 Get a free home valuation from Dr. Jan Duffy: (702) 500-1955`,
     cta: {

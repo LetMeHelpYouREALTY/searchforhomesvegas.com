@@ -157,29 +157,28 @@ export default function SellersPage() {
           {/* Market Stats */}
           <section className="mb-16 bg-slate-900 text-white rounded-2xl p-8 md:p-12 max-w-5xl mx-auto">
             <h2 className="text-2xl font-bold mb-4 text-center">
-              Las Vegas Seller Market Statistics | January 2026
+              Las Vegas Valley Seller Market | November 2026
             </h2>
+            <p className="text-center text-sm opacity-80 mb-6">Source: Las Vegas REALTORS®, existing homes sold through the MLS</p>
             <p className="text-slate-300 text-center max-w-3xl mx-auto mb-8">
-              The Las Vegas housing market remains favorable for sellers with low inventory and 
-              steady demand. Well-priced homes are selling quickly, and appreciation continues 
-              to outpace national averages. Here's what sellers need to know about current conditions.
+              Las Vegas sellers face more competition than a year ago: nearly a seven-month supply of homes, with the median price slightly below last year. Well-priced, well-prepared homes still sell. Here's what sellers need to know about current conditions.
             </p>
             <div className="grid grid-cols-2 md:grid-cols-4 gap-6">
               <div className="text-center">
-                <div className="text-3xl font-bold text-green-400 mb-1">+4.2%</div>
-                <div className="text-slate-300 text-sm">Year-Over-Year Appreciation</div>
+                <div className="text-3xl font-bold text-green-400 mb-1">-2.7%</div>
+                <div className="text-slate-300 text-sm">Median Price From a Year Ago</div>
               </div>
               <div className="text-center">
-                <div className="text-3xl font-bold mb-1">28 Days</div>
-                <div className="text-slate-300 text-sm">Avg. Days on Market</div>
+                <div className="text-3xl font-bold mb-1">69.2%</div>
+                <div className="text-slate-300 text-sm">Homes Sold Within 60 Days</div>
               </div>
               <div className="text-center">
-                <div className="text-3xl font-bold mb-1">2.1 Mo</div>
-                <div className="text-slate-300 text-sm">Inventory (Seller's Market)</div>
+                <div className="text-3xl font-bold mb-1">~7 Mo</div>
+                <div className="text-slate-300 text-sm">Supply of Homes for Sale</div>
               </div>
               <div className="text-center">
-                <div className="text-3xl font-bold mb-1">98.5%</div>
-                <div className="text-slate-300 text-sm">List-to-Sale Price Ratio</div>
+                <div className="text-3xl font-bold mb-1">26.7%</div>
+                <div className="text-slate-300 text-sm">Sales Paid in Cash</div>
               </div>
             </div>
           </section>
@@ -366,9 +365,9 @@ export default function SellersPage() {
               </div>
               <div className="text-center">
                 <TrendingUp className="h-24 w-24 text-blue-200 mx-auto mb-4" />
-                <p className="text-2xl font-bold">$450,000</p>
-                <p className="text-blue-200">Median Home Price (Jan 2026)</p>
-                <p className="text-blue-300 text-sm mt-2">Up 4.2% from last year</p>
+                <p className="text-2xl font-bold">$476,000</p>
+                <p className="text-blue-200">Median Single-Family Price (Las Vegas valley, Nov 2026)</p>
+                <p className="text-blue-300 text-sm mt-2">Down 2.7% from a year ago · Source: Las Vegas REALTORS®</p>
               </div>
             </div>
           </section>
@@ -386,7 +385,7 @@ export default function SellersPage() {
               {[
                 {
                   q: "How long will it take to sell my Las Vegas home?",
-                  a: "Well-priced Las Vegas homes are selling in an average of 28 days. Luxury homes ($1M+) may take 45+ days. The key is pricing correctly from day one—overpriced homes can sit for months, losing both time and money.",
+                  a: "In November 2026, 69.2% of Las Vegas valley homes sold within 60 days (Las Vegas REALTORS®). Luxury homes ($1M+) may take longer. The key is pricing correctly from day one—overpriced homes can sit for months, losing both time and money.",
                 },
                 {
                   q: "What do I need to do to prepare my home for sale?",
@@ -402,7 +401,7 @@ export default function SellersPage() {
                 },
                 {
                   q: "Should I wait for prices to go higher?",
-                  a: "Current appreciation of 4.2% year-over-year suggests prices are stable with gradual increases. Timing the market is difficult—most sellers do better by listing when ready rather than waiting. Dr. Jan can provide a personalized market analysis to help you decide.",
+                  a: "In November 2026 the Las Vegas valley median single-family price was $476,000, down 2.7% from a year earlier (Las Vegas REALTORS®), so waiting for higher prices may not pay off. Timing the market is difficult—most sellers do better by listing when ready rather than waiting. Dr. Jan can provide a personalized market analysis to help you decide.",
                 },
                 {
                   q: "Do I need to be moved out before listing?",

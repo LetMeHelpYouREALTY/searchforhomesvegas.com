@@ -78,14 +78,14 @@ export default function MoveUpSellerPage() {
                 <div className="text-sm text-green-200 mt-2">For 2015-2021 purchases</div>
               </div>
               <div className="text-center bg-white/10 rounded-xl p-6">
-                <div className="text-4xl font-bold mb-2">4 Months</div>
-                <div className="text-green-100">Current Inventory</div>
+                <div className="text-4xl font-bold mb-2">~7 Months</div>
+                <div className="text-green-100">Supply of Homes, Las Vegas Valley (Nov 2026)</div>
                 <div className="text-sm text-green-200 mt-2">Your purchase is easier</div>
               </div>
               <div className="text-center bg-white/10 rounded-xl p-6">
-                <div className="text-4xl font-bold mb-2">28 Days</div>
-                <div className="text-green-100">Avg. Days to Sell</div>
-                <div className="text-sm text-green-200 mt-2">Priced-right homes</div>
+                <div className="text-4xl font-bold mb-2">69.2%</div>
+                <div className="text-green-100">Sold Within 60 Days</div>
+                <div className="text-sm text-green-200 mt-2">Las Vegas valley, Nov 2026 · Las Vegas REALTORS®</div>
               </div>
             </div>
             <p className="text-center text-green-100 text-lg">

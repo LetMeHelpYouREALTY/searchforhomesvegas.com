@@ -193,7 +193,7 @@ export default function ListingsPage() {
               The Las Vegas real estate market offers exceptional value compared to California and 
               other western states. With no state income tax and housing prices 40-60% lower than 
               coastal cities, your dollar stretches further in Southern Nevada. Here's what you can 
-              expect at different price points in the current January 2026 market.
+              expect at different price points in today's market.
             </p>
             <div className="space-y-4">
               {priceRanges.map((price, index) => (
@@ -306,30 +306,27 @@ export default function ListingsPage() {
           {/* Market Stats */}
           <section className="mb-16 max-w-6xl mx-auto">
             <h2 className="text-3xl font-bold text-slate-900 mb-4 text-center">
-              Las Vegas Real Estate Market Statistics
+              Las Vegas Valley Market | November 2026
             </h2>
             <p className="text-slate-600 text-center max-w-3xl mx-auto mb-8">
-              The Las Vegas housing market remains strong heading into 2026, with steady appreciation 
-              and healthy inventory levels. Understanding current market conditions helps buyers 
-              make informed decisions about timing, pricing, and negotiation strategies. Here's a 
-              snapshot of the current market as of January 2026.
+              Buyers have more homes to choose from than a year ago, and prices are slightly below last year. Understanding current market conditions helps buyers make informed decisions about timing, pricing, and negotiation strategies. Here's a snapshot of the Las Vegas valley in November 2026 (Source: Las Vegas REALTORS®).
             </p>
             <div className="grid grid-cols-2 md:grid-cols-4 gap-4">
               <div className="bg-blue-50 rounded-lg p-6 text-center">
-                <div className="text-3xl font-bold text-blue-600 mb-1">$450K</div>
-                <div className="text-sm text-slate-600">Median Home Price</div>
+                <div className="text-3xl font-bold text-blue-600 mb-1">$476K</div>
+                <div className="text-sm text-slate-600">Median Single-Family Price</div>
               </div>
               <div className="bg-blue-50 rounded-lg p-6 text-center">
-                <div className="text-3xl font-bold text-blue-600 mb-1">28</div>
-                <div className="text-sm text-slate-600">Avg Days on Market</div>
+                <div className="text-3xl font-bold text-blue-600 mb-1">69.2%</div>
+                <div className="text-sm text-slate-600">Homes Sold Within 60 Days</div>
               </div>
               <div className="bg-blue-50 rounded-lg p-6 text-center">
-                <div className="text-3xl font-bold text-blue-600 mb-1">4,850</div>
-                <div className="text-sm text-slate-600">Active Listings</div>
+                <div className="text-3xl font-bold text-blue-600 mb-1">7,753</div>
+                <div className="text-sm text-slate-600">Homes Listed Without Offers</div>
               </div>
               <div className="bg-blue-50 rounded-lg p-6 text-center">
-                <div className="text-3xl font-bold text-blue-600 mb-1">+4.2%</div>
-                <div className="text-sm text-slate-600">Year-Over-Year</div>
+                <div className="text-3xl font-bold text-blue-600 mb-1">-2.7%</div>
+                <div className="text-sm text-slate-600">Median Price From a Year Ago</div>
               </div>
             </div>
           </section>
@@ -425,9 +422,7 @@ export default function ListingsPage() {
                   How competitive is the Las Vegas housing market in 2026?
                 </h3>
                 <p className="text-slate-600">
-                  The Las Vegas market is moderately competitive with 2.1 months of inventory—a 
-                  slight seller's market. Well-priced homes in desirable areas like Summerlin and 
-                  Henderson often receive multiple offers within the first week. Having a 
+                  Buyers have more room right now. In November 2026 the Las Vegas valley had nearly a seven-month supply of homes, up from five months a year earlier (Las Vegas REALTORS®). About six months is usually called balanced, so buyers have more choices and more room to negotiate, though well-priced homes still sell: 69.2% sold within 60 days. Having a 
                   pre-approval and experienced agent gives you a significant advantage.
                 </p>
               </div>

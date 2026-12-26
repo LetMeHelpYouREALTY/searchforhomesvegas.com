@@ -143,23 +143,24 @@ export default function HomeValuationPage() {
 
               {/* Market Stats */}
               <div className="bg-blue-50 rounded-lg p-8">
-                <h3 className="font-bold text-slate-900 mb-4">Las Vegas Market | January 2026</h3>
+                <h3 className="font-bold text-slate-900 mb-4">Las Vegas Valley Market | November 2026</h3>
+                <p className="text-xs text-slate-500 mb-3">Source: Las Vegas REALTORS®</p>
                 <div className="grid grid-cols-2 gap-4">
                   <div className="text-center">
-                    <div className="text-2xl font-bold text-blue-600">$450K</div>
-                    <div className="text-sm text-slate-600">Median Home Price</div>
+                    <div className="text-2xl font-bold text-blue-600">$476K</div>
+                    <div className="text-sm text-slate-600">Median Single-Family Price</div>
                   </div>
                   <div className="text-center">
-                    <div className="text-2xl font-bold text-green-600">+4.2%</div>
-                    <div className="text-sm text-slate-600">YoY Appreciation</div>
+                    <div className="text-2xl font-bold text-green-600">-2.7%</div>
+                    <div className="text-sm text-slate-600">Median Price From a Year Ago</div>
                   </div>
                   <div className="text-center">
-                    <div className="text-2xl font-bold text-blue-600">28 Days</div>
-                    <div className="text-sm text-slate-600">Avg. Days on Market</div>
+                    <div className="text-2xl font-bold text-blue-600">69.2%</div>
+                    <div className="text-sm text-slate-600">Homes Sold Within 60 Days</div>
                   </div>
                   <div className="text-center">
-                    <div className="text-2xl font-bold text-blue-600">2.1 Mo</div>
-                    <div className="text-sm text-slate-600">Inventory</div>
+                    <div className="text-2xl font-bold text-blue-600">~7 Mo</div>
+                    <div className="text-sm text-slate-600">Supply of Homes for Sale</div>
                   </div>
                 </div>
               </div>
@@ -306,8 +307,7 @@ export default function HomeValuationPage() {
                 <DollarSign className="h-8 w-8 text-blue-600 mb-4" />
                 <h3 className="font-bold text-slate-900 mb-2">Market Conditions</h3>
                 <p className="text-slate-600 text-sm">
-                  Interest rates, inventory levels, and seasonal demand fluctuate. January 2026
-                  shows 2.1 months inventory—still a seller's market but more balanced than 2021-2022.
+                  Interest rates, inventory levels, and seasonal demand fluctuate. In November 2026 the Las Vegas valley had nearly a seven-month supply of homes (Las Vegas REALTORS®), so buyers have more choices and more room to negotiate than a year ago.
                 </p>
               </div>
               <div className="bg-white rounded-lg p-6 shadow-sm">

@@ -180,8 +180,8 @@ export const gbpFAQs = [
     answer: "Dr. Jan handles sensitive transactions with discretion and professionalism. For probate sales, she coordinates with estate attorneys and ensures court compliance. For divorce sales, she provides neutral representation and works with both parties' attorneys. Call (702) 500-1955 for a confidential consultation.",
   },
   {
-    question: "What is the average home price in Las Vegas in 2026?",
-    answer: "As of January 2026, the Las Vegas median home price is $450,000, up 4.2% year-over-year. Henderson's median is slightly higher at $485,000. Luxury communities like Summerlin average $625,000, while The Ridges averages $2.5 million. Contact Dr. Jan for current market data.",
+    question: "What is the median home price in Las Vegas in 2026?",
+    answer: "In November 2026, the median single-family home price across the Las Vegas valley was $476,000, down 2.7% from a year earlier, and the median condo or townhome price was $263,500, according to Las Vegas REALTORS®. Prices vary widely by neighborhood. Contact Dr. Jan for current numbers for a specific community.",
   },
   {
     question: "Does Dr. Jan work with first-time home buyers?",

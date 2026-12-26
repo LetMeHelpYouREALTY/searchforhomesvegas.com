@@ -7,9 +7,9 @@ import type { Metadata } from "next";
 import { withPageCanonical } from "@/lib/metadata";
 
 export const metadata: Metadata = withPageCanonical("/market-report", {
-  title: "Las Vegas Real Estate Market Report January 2026",
+  title: "Las Vegas Real Estate Market Report, November 2026",
   description:
-    "Get the latest Las Vegas real estate market statistics for January 2026. Median prices, days on market, inventory levels, and expert analysis from Nevada Properties.",
+    "Las Vegas housing numbers for November 2026: valley-wide figures from Las Vegas REALTORS® and local figures from Rechat market data, with expert analysis from Nevada Properties.",
   keywords: [
     "Las Vegas real estate market",
     "Las Vegas home prices 2026",
@@ -23,13 +23,14 @@ export const metadata: Metadata = withPageCanonical("/market-report", {
 const reportSchema = {
   "@context": "https://schema.org",
   "@type": "Report",
-  name: "Las Vegas Real Estate Market Report - January 2026",
+  name: "Las Vegas Valley Real Estate Market Report - November 2026",
   author: {
     "@type": "RealEstateAgent",
     name: "Dr. Jan Duffy",
     worksFor: "Nevada Properties",
   },
   datePublished: "2026-01-23",
+  dateModified: "2026-12-26",
   about: {
     "@type": "Place",
     name: "Las Vegas, Nevada",
@@ -55,7 +56,7 @@ export default function MarketReportPage() {
               Las Vegas Real Estate Market Report
             </h1>
             <p className="text-xl text-slate-600">
-              January 2026 | Expert analysis from{" "}
+              November 2026 numbers | Expert analysis from{" "}
               <strong>Nevada Properties</strong>
             </p>
           </div>
@@ -63,40 +64,41 @@ export default function MarketReportPage() {
           {/* Key Stats Overview */}
           <section className="mb-16 bg-slate-900 text-white rounded-2xl p-8 md:p-12 max-w-6xl mx-auto">
             <h2 className="text-2xl font-bold mb-8 text-center">
-              Las Vegas Market Snapshot | January 2026
+              Las Vegas Valley Market Snapshot | November 2026
             </h2>
             <div className="grid grid-cols-2 md:grid-cols-4 gap-6 md:gap-8">
               <div className="text-center">
-                <div className="text-3xl md:text-4xl font-bold text-blue-400 mb-2">$450,000</div>
-                <div className="text-slate-300 text-sm">Median Home Price</div>
-                <div className="flex items-center justify-center mt-1 text-green-400 text-sm">
-                  <TrendingUp className="h-4 w-4 mr-1" />
-                  +4.2% YoY
-                </div>
-              </div>
-              <div className="text-center">
-                <div className="text-3xl md:text-4xl font-bold text-blue-400 mb-2">28</div>
-                <div className="text-slate-300 text-sm">Days on Market</div>
+                <div className="text-3xl md:text-4xl font-bold text-blue-400 mb-2">$476,000</div>
+                <div className="text-slate-300 text-sm">Median Single-Family Price</div>
                 <div className="flex items-center justify-center mt-1 text-green-400 text-sm">
                   <TrendingDown className="h-4 w-4 mr-1" />
-                  -3 days
+                  Down 2.7% from a year ago
                 </div>
               </div>
               <div className="text-center">
-                <div className="text-3xl md:text-4xl font-bold text-blue-400 mb-2">4,850</div>
-                <div className="text-slate-300 text-sm">Active Listings</div>
+                <div className="text-3xl md:text-4xl font-bold text-blue-400 mb-2">69.2%</div>
+                <div className="text-slate-300 text-sm">Sold Within 60 Days</div>
+                <div className="flex items-center justify-center mt-1 text-green-400 text-sm">
+                  Single-family homes
+                </div>
+              </div>
+              <div className="text-center">
+                <div className="text-3xl md:text-4xl font-bold text-blue-400 mb-2">7,753</div>
+                <div className="text-slate-300 text-sm">Homes Listed Without Offers</div>
                 <div className="flex items-center justify-center mt-1 text-yellow-400 text-sm">
-                  +12% YoY
+                  Up 10.2% from a year ago
                 </div>
               </div>
               <div className="text-center">
-                <div className="text-3xl md:text-4xl font-bold text-blue-400 mb-2">2.1</div>
-                <div className="text-slate-300 text-sm">Months Inventory</div>
+                <div className="text-3xl md:text-4xl font-bold text-blue-400 mb-2">~7</div>
+                <div className="text-slate-300 text-sm">Months of Supply</div>
                 <div className="flex items-center justify-center mt-1 text-slate-400 text-sm">
-                  Seller's Market
+                  Five months a year ago
                 </div>
               </div>
             </div>
+          <p className="text-center text-slate-400 text-xs mt-8">Las Vegas valley, November 2026 · Source: Las Vegas REALTORS®. Existing homes sold through the MLS.</p>
+            <p className="text-center text-slate-300 text-sm mt-3">Northwest Las Vegas (ZIP 89131), November 2026: median sale price $527,000 (down 18.1% from a year ago), 21 homes sold, 23 days on market. Source: Rechat market data, November 2026, all residential.</p>
           </section>
 
           {/* Area Breakdown */}
@@ -104,15 +106,9 @@ export default function MarketReportPage() {
             <h2 className="text-3xl font-bold text-slate-900 mb-8 text-center">
               Market Data by Area
             </h2>
+            <p className="text-slate-500 text-sm text-center mb-6">Area figures below are earlier 2026 estimates and are not updated monthly. Call Dr. Jan for current numbers for your neighborhood.</p>
             <div className="grid md:grid-cols-2 lg:grid-cols-3 gap-6">
               {[
-                {
-                  area: "Las Vegas (Overall)",
-                  median: "$450,000",
-                  change: "+4.2%",
-                  dom: 28,
-                  trend: "up",
-                },
                 {
                   area: "Henderson",
                   median: "$485,000",
@@ -184,11 +180,7 @@ export default function MarketReportPage() {
             </h2>
             <div className="bg-slate-50 rounded-lg p-8">
               <blockquote className="text-lg text-slate-700 italic mb-6">
-                "The Las Vegas market remains strong heading into 2026. We're seeing continued
-                demand from California relocators and remote workers, but the days of 20 offers on
-                every listing are behind us. Buyers finally have some negotiating power, while
-                sellers are still achieving solid appreciation. It's a balanced market that rewards
-                proper pricing and preparation."
+                "Buyers in Las Vegas have more homes to choose from than they've had in years, and more room to negotiate. We're still seeing demand from California relocators and remote workers, and well-priced homes still sell. Sellers who price right from day one and prepare their homes are the ones getting results."
               </blockquote>
               <cite className="text-slate-900 font-semibold">
                 — Dr. Jan Duffy, Nevada Properties
@@ -214,10 +206,10 @@ export default function MarketReportPage() {
                   For Sellers
                 </h3>
                 <ul className="space-y-2 text-slate-600">
-                  <li>• Still a seller's market (2.1 months inventory)</li>
+                  <li>• Nearly a seven-month supply means more competition</li>
                   <li>• Proper pricing is crucial</li>
-                  <li>• 4.2% appreciation in past year</li>
-                  <li>• Well-priced homes sell in under 30 days</li>
+                  <li>• Valley median price down 2.7% from a year ago</li>
+                  <li>• 69.2% of homes sold within 60 days</li>
                 </ul>
               </div>
             </div>
@@ -275,11 +267,11 @@ export default function MarketReportPage() {
                 },
                 {
                   q: "Should I wait for prices to drop?",
-                  a: "Las Vegas prices have historically been resilient. Current appreciation of 4.2% YoY, strong job growth, and continued California migration suggest prices will remain stable or continue gradual increases. Waiting typically costs more than potential savings.",
+                  a: "Prices have eased slightly. In November 2026 the Las Vegas valley median single-family price was $476,000, down 2.7% from a year earlier and below the $490,000 record set in May and June 2026 (Las Vegas REALTORS®). With more homes for sale, buyers can negotiate now. Trying to time the bottom is hard; buying when the payment fits your budget usually matters more.",
                 },
                 {
                   q: "Is this a buyer's or seller's market?",
-                  a: "With 2.1 months of inventory, Las Vegas is technically still a seller's market (6 months is balanced). However, buyers have more leverage than they've had since 2019. It's a balanced environment that rewards proper pricing.",
+                  a: "At November 2026's sales pace, the Las Vegas valley had nearly a seven-month supply of homes, up from five months a year earlier (Las Vegas REALTORS®). About six months is usually called balanced, so buyers now have more homes to choose from and more room to negotiate. Well-priced homes still sell: 69.2% of homes sold within 60 days.",
                 },
                 {
                   q: "What's happening with interest rates?",
