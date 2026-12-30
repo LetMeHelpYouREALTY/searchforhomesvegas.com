@@ -373,7 +373,7 @@ export default function ServicesPage() {
               that built Warren Buffett's empire. This isn't just a logo; it's a commitment to 
               putting your interests first.
             </p>
-            <div className="grid md:grid-cols-3 gap-6 text-center mb-8">
+            <div className="grid md:grid-cols-4 gap-6 text-center mb-8">
               <div>
                 <div className="text-3xl font-bold text-blue-400 mb-2">50,000+</div>
                 <div className="text-slate-300 text-sm">Agents Worldwide</div>
@@ -385,6 +385,10 @@ export default function ServicesPage() {
               <div>
                 <div className="text-3xl font-bold text-blue-400 mb-2">$127M+</div>
                 <div className="text-slate-300 text-sm">Volume Closed</div>
+              </div>
+              <div>
+                <div className="text-3xl font-bold text-blue-400 mb-2">4.9★</div>
+                <div className="text-slate-300 text-sm">Realtor.com (51 reviews, December 2026)</div>
               </div>
             </div>
             <div className="grid md:grid-cols-3 gap-6">
