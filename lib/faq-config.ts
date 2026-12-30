@@ -55,7 +55,7 @@ export const FAQ_BY_PAGE_TYPE: Record<string, FAQ[]> = {
     { question: "How is the resale market for 55+ homes?",
       answer: "Strong and growing. Baby Boomers are retiring in record numbers and Nevada's tax advantages make Las Vegas a top relocation destination. Dr. Jan has sold more Sun City Summerlin homes than any other agent and sees consistent demand — often with multiple offers on well-priced listings." },
     { question: "What's the difference between Sun City, Del Webb, and Trilogy?",
-      answer: "Sun City Summerlin (built 1988–2003) is the most established — larger lots, mature landscaping, proven community culture. Del Webb communities are newer with modern floor plans. Trilogy at Sunstone is the newest, with luxury-level amenities. Dr. Jan offers a free community comparison consultation — call 702-500-1955." },
+      answer: "Sun City Summerlin (built 1988–2003) is the oldest — larger lots, mature landscaping, proven community culture. Del Webb communities are newer with modern floor plans. Trilogy at Sunstone is the newest, with luxury-level amenities. Dr. Jan offers a free community comparison consultation — call 702-500-1955." },
   ],
 
   search: [
@@ -77,11 +77,11 @@ export const FAQ_BY_PAGE_TYPE: Record<string, FAQ[]> = {
     { question: "Why are people moving from California to Las Vegas?",
       answer: "Three big reasons: no state income tax (saves a California family $15K–$50K+/year), home prices 30–50% lower than comparable California markets, and no capital gains tax on home sales. Las Vegas also has 300+ days of sunshine and a 20-minute commute vs. California's 60–90 minutes." },
     { question: "What Las Vegas neighborhoods are most popular with California relocators?",
-      answer: "Summerlin is the #1 choice — master-planned, safe, green, and reminiscent of suburban California. Henderson's Green Valley and MacDonald Ranch are strong seconds. Both offer top-tier amenities, newer construction, and easy airport access for those still traveling back to California for work." },
+      answer: "Summerlin is the #1 choice — master-planned, green, and reminiscent of suburban California. Henderson's Green Valley and MacDonald Ranch are strong seconds. Both offer top-tier amenities, newer construction, and easy airport access for those still traveling back to California for work." },
     { question: "How does the buying process work if I'm relocating from out of state?",
       answer: "Dr. Jan specializes in relocation buyers. She conducts live video tours, sends detailed neighborhood comparisons, and can represent you through the entire process remotely if needed. Most relocation clients close without ever physically visiting until moving day." },
-    { question: "Is Las Vegas a good place to raise a family?",
-      answer: "Absolutely — especially in master-planned communities. Summerlin, Henderson, and North Las Vegas have excellent parks, rec centers, and nearby public schools. The cost of living advantage means families can afford more space and better neighborhoods than they could in California or the Pacific Northwest." },
+    { question: "What parks and recreation does Las Vegas offer?",
+      answer: "Master-planned communities in Summerlin, Henderson, and North Las Vegas have large park systems, rec centers, and nearby public schools (check zoning with CCSD). Lower housing costs than California often mean more square footage for the money." },
     { question: "What hidden costs should I know about moving to Nevada?",
       answer: "Las Vegas has relatively low property taxes (about 0.5–0.7% of assessed value) but Nevada has higher vehicle registration fees. HOA fees in master-planned communities run $50–$350/month. Dr. Jan gives every relocation client a full cost comparison worksheet before they commit." },
     { question: "How fast can I close if I find the right home?",

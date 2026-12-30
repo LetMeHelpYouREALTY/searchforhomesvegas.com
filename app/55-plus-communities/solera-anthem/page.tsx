@@ -32,7 +32,7 @@ export const metadata: Metadata = withPageCanonical("/55-plus-communities/solera
   openGraph: {
     title: "Solera at Anthem - Intimate Guard-Gated 55+ in Henderson",
     description:
-      "Close-knit community with guard-gated security. Lower HOA fees, Henderson safety. From $380K. Dr. Jan Duffy, BHHS.",
+      "Close-knit community with guard-gated security. Lower HOA fees, Henderson location. From $380K. Dr. Jan Duffy, BHHS.",
     type: "website",
   },
 });
@@ -251,7 +251,7 @@ export default function SoleraAnthemPage() {
           {/* Henderson Location */}
           <section className="mb-16 bg-slate-50 rounded-2xl p-8 md:p-12 max-w-5xl mx-auto">
             <h2 className="text-3xl font-bold text-slate-900 mb-6 text-center">
-              Henderson: Crime Data You Can Check
+              Henderson Location
             </h2>
             <div className="grid md:grid-cols-2 gap-6">
               <div className="bg-white rounded-xl p-6 border border-slate-200">
@@ -259,12 +259,11 @@ export default function SoleraAnthemPage() {
                   <Shield className="h-6 w-6 text-teal-600 mr-3 flex-shrink-0" />
                   <div>
                     <h3 className="font-bold text-slate-900 mb-2">
-                      Top Safety Rankings
+                      Guard-Gated Entry
                     </h3>
                     <p className="text-slate-600 text-sm">
-                      Henderson Police publish a 90-day crime map online within the
-                      cities in America. Double security: Henderson's safety plus
-                      Solera's guard gate.
+                      Solera has a guard-gated entrance. Crime data is public. See the
+                      police department&apos;s crime map.
                     </p>
                   </div>
                 </div>
@@ -349,8 +348,7 @@ export default function SoleraAnthemPage() {
                     Guard-gated entry in Henderson
                   </strong>
                   <p className="text-slate-600 text-sm">
-                    Double layer of security: Henderson's safety record plus 24/7
-                    guard gate
+                    24/7 guard gate
                   </p>
                 </div>
               </div>

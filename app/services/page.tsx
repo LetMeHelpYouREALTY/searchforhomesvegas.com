@@ -264,7 +264,7 @@ export default function ServicesPage() {
             <p className="text-slate-600 text-center max-w-3xl mx-auto mb-8">
               Beyond traditional buying and selling, Dr. Jan Duffy offers specialized services 
               for unique situations. Whether you're an investor building a rental portfolio, 
-              a California family relocating for tax savings, or a retiree seeking the perfect 
+              a California buyer relocating for tax savings, or a retiree seeking the perfect 
               55+ community, these focused services ensure you receive expert guidance tailored 
               to your specific needs.
             </p>
@@ -373,7 +373,7 @@ export default function ServicesPage() {
               that built Warren Buffett's empire. This isn't just a logo; it's a commitment to 
               putting your interests first.
             </p>
-            <div className="grid md:grid-cols-4 gap-6 text-center mb-8">
+            <div className="grid md:grid-cols-3 gap-6 text-center mb-8">
               <div>
                 <div className="text-3xl font-bold text-blue-400 mb-2">50,000+</div>
                 <div className="text-slate-300 text-sm">Agents Worldwide</div>
@@ -385,10 +385,6 @@ export default function ServicesPage() {
               <div>
                 <div className="text-3xl font-bold text-blue-400 mb-2">$127M+</div>
                 <div className="text-slate-300 text-sm">Volume Closed</div>
-              </div>
-              <div>
-                <div className="text-3xl font-bold text-blue-400 mb-2">5.0★</div>
-                <div className="text-slate-300 text-sm">Realtor.com (50 reviews)</div>
               </div>
             </div>
             <div className="grid md:grid-cols-3 gap-6">

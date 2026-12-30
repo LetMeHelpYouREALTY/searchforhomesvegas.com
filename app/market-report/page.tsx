@@ -178,15 +178,6 @@ export default function MarketReportPage() {
             <h2 className="text-3xl font-bold text-slate-900 mb-8 text-center">
               Expert Market Analysis
             </h2>
-            <div className="bg-slate-50 rounded-lg p-8">
-              <blockquote className="text-lg text-slate-700 italic mb-6">
-                "Buyers in Las Vegas have more homes to choose from than they've had in years, and more room to negotiate. We're still seeing demand from California relocators and remote workers, and well-priced homes still sell. Sellers who price right from day one and prepare their homes are the ones getting results."
-              </blockquote>
-              <cite className="text-slate-900 font-semibold">
-                — Dr. Jan Duffy, Nevada Properties
-              </cite>
-            </div>
-
             <div className="mt-8 grid md:grid-cols-2 gap-6">
               <div className="bg-white border border-slate-200 rounded-lg p-6">
                 <h3 className="font-bold text-slate-900 mb-4 flex items-center">

@@ -182,8 +182,8 @@ export default function InspiradaPage() {
               <h3 className="text-2xl font-bold text-slate-900 mt-12 mb-6">Inspirada School Districts</h3>
               <div className="not-prose bg-white border border-slate-200 rounded-xl p-6">
                 <p className="text-slate-700 mb-4">
-                  Inspirada is served by excellent Henderson schools, with newer facilities built to
-                  serve the growing community:
+                  Inspirada is served by Clark County School District, with newer facilities built to
+                  serve the growing community. Assignments depend on the address, so check zoning with CCSD.
                 </p>
                 <div className="grid md:grid-cols-3 gap-4">
                   <div>
@@ -198,7 +198,7 @@ export default function InspiradaPage() {
                   <div>
                     <h5 className="font-bold text-slate-900 mb-2">Middle & High Schools</h5>
                     <ul className="text-slate-600 text-sm space-y-1">
-                      <li>• Coronado High School (8/10)</li>
+                      <li>• Coronado High School</li>
                       <li>• Foothill High School</li>
                       <li>• Del Webb Middle School</li>
                       <li>• Mannion Middle School</li>
@@ -295,22 +295,6 @@ export default function InspiradaPage() {
             </div>
           </section>
 
-          {/* Expert Quote */}
-          <section className="mb-16 max-w-4xl mx-auto">
-            <div className="bg-blue-50 border-l-4 border-blue-600 rounded-lg p-8">
-              <blockquote className="text-lg text-slate-700 italic mb-4">
-                "Inspirada isn't just a place to live—it's a lifestyle. Families move here for the
-                pools, the trails, and the community events that make weekends special. As a
-                agent, I help clients find the specific neighborhood
-                within Inspirada that matches how they want to live, whether that's close to the
-                main pool complex or on a quiet cul-de-sac backing to open space."
-              </blockquote>
-              <cite className="text-slate-900 font-semibold">
-                — Dr. Jan Duffy, Nevada Properties
-              </cite>
-            </div>
-          </section>
-
           {/* FAQ Section */}
           <section className="mb-16 max-w-4xl mx-auto">
             <h2 className="text-3xl font-bold text-slate-900 mb-8 text-center">
@@ -340,9 +324,8 @@ export default function InspiradaPage() {
                   How are the schools in Inspirada?
                 </h3>
                 <p className="text-slate-600">
-                  Inspirada is served by highly-rated Henderson schools including newer facilities
-                  built specifically for the growing community. The area attracts families specifically
-                  for its educational options and parks.
+                  Inspirada is served by Clark County School District, including newer facilities
+                  built for the growing community. Assignments depend on the address, so check zoning with CCSD.
                 </p>
               </div>
               <div className="bg-white border border-slate-200 rounded-lg p-6">

@@ -109,8 +109,8 @@ export default function MoveUpSellerPage() {
                 <div className="flex-grow">
                   <h3 className="font-bold text-slate-900 mb-1">Centennial Hills → Summerlin</h3>
                   <p className="text-slate-600 text-sm">
-                    Upgrade from $450K starter to $650K+ in Downtown Summerlin area. Better schools,
-                    walkable amenities, Red Rock views.
+                    Upgrade from $450K starter to $650K+ in Downtown Summerlin area. Walkable
+                    amenities, Red Rock views.
                   </p>
                 </div>
                 <ArrowRight className="h-6 w-6 text-blue-600 flex-shrink-0 ml-4" />
@@ -125,7 +125,7 @@ export default function MoveUpSellerPage() {
                 <div className="flex-grow">
                   <h3 className="font-bold text-slate-900 mb-1">Green Valley → MacDonald Ranch</h3>
                   <p className="text-slate-600 text-sm">
-                    Move from established Green Valley ($520K) to luxury Henderson ($800K+).
+                    Move from Green Valley ($520K) to luxury Henderson ($800K+).
                     Larger lots, custom features, mountain views.
                   </p>
                 </div>
@@ -360,7 +360,7 @@ export default function MoveUpSellerPage() {
                 },
                 {
                   q: "How do schools factor into a move-up decision?",
-                  a: "Schools significantly impact both your quality of life and resale value. Moving to better school zones (like Summerlin's Palo Verde High School district or Henderson's Coronado) often justifies higher prices through appreciation and demand.",
+                  a: "School assignments depend on the address, so check zoning with CCSD for any home you consider (for example, the Palo Verde High School or Coronado High School zones). Dr. Jan can pull the boundary information for a specific address.",
                 },
                 {
                   q: "What are the tax implications of selling and buying?",
